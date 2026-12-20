@@ -1,0 +1,186 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "workshop_upgrades"
+	group: ""
+	icon: {
+		id: "create:wrench"
+	}
+	id: "1100000000000002"
+	images: [ ]
+	order_index: 2
+	quest_links: [
+		{
+			id: "6100000000000110"
+			linked_quest: "2100000000000010"
+			shape: "circle"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "6100000000000101"
+			linked_quest: "2100000000000001"
+			shape: "circle"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "6100000000000102"
+			linked_quest: "2100000000000002"
+			shape: "circle"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "610000000000010C"
+			linked_quest: "210000000000000C"
+			shape: "circle"
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+	quests: [
+		{
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "ars_nouveau:storage_lectern"
+			}
+			id: "210000000000000B"
+			optional: true
+			rewards: [
+				{
+					auto: "disabled"
+					id: "5100000000000001"
+					item: {
+						count: 1
+						id: "ars_nouveau:storage_lectern"
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "5100000000000002"
+					item: {
+						count: 1
+						id: "ars_nouveau:bookwyrm_charm"
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "disabled"
+					id: "5100000000000003"
+					item: {
+						count: 1
+						id: "ars_nouveau:dominion_wand"
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "310000000000000B"
+				item: { count: 1, id: "minecraft:barrel" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2100000000000002"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000007"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000007"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2100000000000002"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000008"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000008"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000008"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000009"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000009"
+				item: { count: 1, id: "create:andesite_funnel" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000000C"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "210000000000000A"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000000A"
+				item: { count: 1, id: "create:item_vault" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000000B"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:parts_bin"
+			}
+			id: "210000000000002D"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000002D"
+				item: { count: 1, id: "lastsunrise:parts_bin" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+	]
+}

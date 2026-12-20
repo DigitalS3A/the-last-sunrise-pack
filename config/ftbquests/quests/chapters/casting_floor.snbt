@@ -1,0 +1,535 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "casting_floor"
+	group: ""
+	icon: {
+		id: "tfmg:casting_basin"
+	}
+	id: "1100000000000008"
+	images: [ ]
+	order_index: 7
+	quest_links: [
+		{
+			id: "610000000000080E"
+			linked_quest: "210000000000000E"
+			shape: "circle"
+			x: -4.125d
+			y: 0.0d
+		}
+		{
+			id: "610000000000084C"
+			linked_quest: "210000000000004C"
+			shape: "circle"
+			x: 2.875d
+			y: 2.5d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["210000000000000E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:fireproof_brick"
+			}
+			id: "210000000000004D"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "310000000000004D"
+				item: { count: 1, id: "tfmg:fireproof_brick" }
+				type: "item"
+			}]
+			x: -2.375d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000004D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:cast_iron_ingot"
+			}
+			id: "210000000000004E"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "310000000000004E"
+				item: { count: 1, id: "tfmg:cast_iron_ingot" }
+				type: "item"
+			}]
+			x: -0.625d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000004E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:blast_furnace_output"
+			}
+			id: "210000000000004F"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "310000000000004F"
+				item: { count: 1, id: "tfmg:blast_furnace_output" }
+				type: "item"
+			}]
+			x: 1.125d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000004F"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:casting_basin"
+			}
+			id: "2100000000000050"
+			optional: true
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000050"
+				item: { count: 1, id: "tfmg:casting_basin" }
+				type: "item"
+			}]
+			x: 2.875d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000050"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:steel_ingot"
+			}
+			id: "2100000000000051"
+			optional: true
+			shape: "circle"
+			size: 1.25d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "3100000000000051"
+				item: { count: 1, id: "tfmg:steel_ingot" }
+				type: "item"
+			}]
+			x: 4.625d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000004D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:coke_oven"
+			}
+			id: "2100000000000052"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000052"
+				item: { count: 1, id: "tfmg:coke_oven" }
+				type: "item"
+			}]
+			x: -2.375d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2100000000000052"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:air_intake"
+			}
+			id: "2100000000000053"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000053"
+				item: { count: 1, id: "tfmg:air_intake" }
+				type: "item"
+			}]
+			x: -0.625d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2100000000000053"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:blast_stove"
+			}
+			id: "2100000000000054"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "3100000000000054"
+				item: { count: 1, id: "tfmg:blast_stove" }
+				type: "item"
+			}]
+			x: 1.125d
+			y: -2.5d
+		}
+		{
+			dependencies: ["210000000000004D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:limesand"
+			}
+			id: "2100000000000055"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3100000000000055"
+				item: { count: 1, id: "tfmg:limesand" }
+				type: "item"
+			}]
+			x: -2.375d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000004F"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:smart_fluid_pipe"
+			}
+			id: "2100000000000056"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000056"
+				item: { count: 1, id: "create:smart_fluid_pipe" }
+				type: "item"
+			}]
+			x: 1.125d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2100000000000051"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:flarestack"
+			}
+			id: "2100000000000057"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000057"
+				item: { count: 1, id: "tfmg:flarestack" }
+				type: "item"
+			}]
+			x: 4.625d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2100000000000057"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:stockpile_switch"
+			}
+			id: "2100000000000058"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000058"
+				item: { count: 1, id: "create:stockpile_switch" }
+				type: "item"
+			}]
+			x: 2.875d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"210000000000004C"
+				"2100000000000051"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:comparator"
+			}
+			id: "2100000000000059"
+			optional: true
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				advancement: "lastsunrise:workshop/first_pour"
+				criterion: ""
+				icon: {
+					id: "minecraft:comparator"
+				}
+				id: "3100000000000059"
+				type: "advancement"
+			}]
+			x: 4.625d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000004D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "210000000000005A"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "310000000000005A"
+				item: { count: 1, id: "tfmg:fireproof_brick" }
+				type: "item"
+			}]
+			x: -0.625d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000004D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:parts_bin"
+			}
+			id: "210000000000005B"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "310000000000005B"
+				item: { count: 1, id: "create:crushed_raw_iron" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2100000000000057"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:hardened_planks"
+			}
+			id: "210000000000005C"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "310000000000005C"
+				item: { count: 1, id: "tfmg:hardened_planks" }
+				type: "item"
+			}]
+			x: 6.375d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2100000000000051"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:slag_block"
+			}
+			id: "210000000000005D"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "310000000000005D"
+				item: { count: 1, id: "tfmg:slag_block" }
+				type: "item"
+			}]
+			x: 6.375d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000059"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:listening_station"
+			}
+			id: "210000000000005E"
+			optional: true
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "lastsunrise:workshop/eighth_note"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:listening_station"
+				}
+				id: "310000000000005E"
+				type: "advancement"
+			}]
+			x: 6.375d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000005E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:paper"
+			}
+			id: "210000000000005F"
+			optional: true
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				advancement: "lastsunrise:workshop/paper_order"
+				criterion: ""
+				icon: {
+					id: "minecraft:paper"
+				}
+				id: "310000000000005F"
+				type: "advancement"
+			}]
+			x: 8.125d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2100000000000051"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "sunrise_molds:pump_mold"
+			}
+			id: "2100000000000061"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000061"
+				item: { count: 1, id: "sunrise_molds:pump_mold" }
+				type: "item"
+			}]
+			x: 6.375d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2100000000000051"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:capacitor"
+			}
+			id: "2100000000000062"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3100000000000062"
+				item: { count: 1, id: "tfmg:capacitor" }
+				type: "item"
+			}]
+			x: 6.375d
+			y: 1.25d
+		}
+		{
+			dependencies: ["2100000000000051"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "tfmg:gas_lamp"
+			}
+			id: "2100000000000063"
+			optional: true
+			shape: "diamond"
+			size: 1.0d
+			tasks: [{
+				consume_items: false
+				id: "3100000000000063"
+				item: { count: 1, id: "tfmg:crude_oil_bucket" }
+				type: "item"
+			}]
+			x: 2.875d
+			y: -1.25d
+		}
+	]
+}

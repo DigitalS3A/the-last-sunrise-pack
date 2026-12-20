@@ -1,0 +1,14 @@
+version:3955
+onboardAccessibility:false
+joinedFirstServer:true
+key_key.ftbquests.quests:key.keyboard.j
+key_key.parcool.crawl:key.keyboard.b
+key_key.parcool.hide_in_block:key.keyboard.b
+key_key.lastsunrise.hold:key.keyboard.h
+key_key.jei.showRecipe:key.keyboard.r
+key_key.jei.showUses:key.keyboard.u
+key_key.curios.open.desc:key.keyboard.g
+key_key.ars_nouveau.open_book:key.keyboard.c
+key_key.ponder.ponder:key.keyboard.w
+key_gui.xaero_new_waypoint:key.keyboard.n
+key_gui.xaero_enlarge_map:key.keyboard.o

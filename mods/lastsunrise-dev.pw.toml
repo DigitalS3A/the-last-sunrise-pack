@@ -1,0 +1,8 @@
+name = "lastsunrise-dev"
+filename = "lastsunrise-dev.jar"
+side = "both"
+
+[download]
+url = "https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.2/lastsunrise-dev.jar"
+hash-format = "sha256"
+hash = "accc2468bc6bf9095a47a9638103c041a3111f2a482732839b515f59e6d1e6dd"

@@ -1,0 +1,479 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "light_in_the_window"
+	group: ""
+	icon: {
+		id: "lastsunrise:tide_lantern"
+	}
+	id: "1100000000000005"
+	images: [ ]
+	order_index: 4
+	quest_links: [
+		{
+			id: "6100000000000306"
+			linked_quest: "2100000000000006"
+			shape: "circle"
+			x: 1.0d
+			y: -2.1d
+		}
+		{
+			id: "610000000000041E"
+			linked_quest: "210000000000001E"
+			shape: "circle"
+			x: 5.0d
+			y: 2.2d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["2100000000000006"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:starbell"
+			}
+			id: "2100000000000012"
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "lastsunrise:workshop/bloom"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:starbell"
+				}
+				id: "3100000000000012"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -2.1d
+		}
+		{
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:silverreed"
+			}
+			id: "2100000000000013"
+			tasks: [{
+				id: "3100000000000013"
+				item: { count: 1, id: "lastsunrise:silverreed" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000013"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:silver_fibre"
+			}
+			id: "2100000000000014"
+			tasks: [{
+				id: "3100000000000014"
+				item: { count: 1, id: "lastsunrise:silver_fibre" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000014"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:starwick"
+			}
+			id: "2100000000000015"
+			tasks: [{
+				id: "3100000000000015"
+				item: { count: 1, id: "lastsunrise:starwick" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "ars_nouveau:imbuement_chamber"
+			}
+			id: "2100000000000016"
+			tasks: [{
+				id: "3100000000000016"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.2d
+		}
+		{
+			dependencies: [
+				"2100000000000015"
+				"2100000000000016"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:radiant_wick"
+			}
+			id: "2100000000000017"
+			tasks: [{
+				id: "3100000000000017"
+				item: { count: 1, id: "lastsunrise:radiant_wick" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000017"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:tide_lantern"
+			}
+			id: "2100000000000018"
+			tasks: [{
+				id: "3100000000000018"
+				item: { count: 1, id: "lastsunrise:tide_lantern" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2100000000000012"
+				"2100000000000018"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:tide_lantern"
+			}
+			id: "2100000000000019"
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [{
+				advancement: "lastsunrise:workshop/window"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:tide_lantern"
+				}
+				id: "3100000000000019"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000016"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "ars_nouveau:source_jar"
+			}
+			id: "210000000000001A"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000001A"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["210000000000001A"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "ars_nouveau:agronomic_sourcelink"
+			}
+			id: "210000000000001B"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000001B"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2100000000000013"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:dispenser"
+			}
+			id: "210000000000001C"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000001C"
+				item: { count: 1, id: "minecraft:dispenser" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["2100000000000014"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:mechanical_pump"
+			}
+			id: "210000000000001D"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000001D"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.2d
+		}
+		{
+			dependencies: ["210000000000001D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:water_sight_glass"
+			}
+			id: "210000000000002A"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000002A"
+				item: { count: 1, id: "lastsunrise:water_sight_glass" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.2d
+		}
+		{
+			dependencies: ["210000000000001B"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:mechanical_harvester"
+			}
+			id: "210000000000003D"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000003D"
+				item: { count: 1, id: "create:mechanical_harvester" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.2d
+		}
+		{
+			dependencies: ["210000000000003D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:portable_storage_interface"
+			}
+			id: "210000000000003E"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000003E"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: 1.35d
+			y: 4.2d
+		}
+		{
+			dependencies: ["210000000000001D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:emberroot"
+			}
+			id: "210000000000003F"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 3L
+				id: "310000000000003F"
+				item: { count: 1, id: "minecraft:bone_meal" }
+				type: "item"
+			}]
+			x: -0.35d
+			y: 4.2d
+		}
+		{
+			dependencies: ["210000000000001C"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:composter"
+			}
+			id: "2100000000000040"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000040"
+				item: { count: 1, id: "minecraft:composter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.2d
+		}
+		{
+			dependencies: ["2100000000000013"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:glow_pear"
+			}
+			id: "2100000000000041"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000041"
+				item: { count: 1, id: "lastsunrise:glow_pear" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.1d
+		}
+		{
+			dependencies: ["2100000000000041"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:pear_toast"
+			}
+			id: "2100000000000042"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000042"
+				item: { count: 1, id: "lastsunrise:pear_toast" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.1d
+		}
+		{
+			dependencies: ["2100000000000042"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:pear_toast"
+			}
+			id: "2100000000000043"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 6L
+				id: "3100000000000043"
+				item: { count: 1, id: "lastsunrise:pear_toast" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.1d
+		}
+		{
+			dependencies: ["2100000000000013"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:apple_bough"
+			}
+			id: "2100000000000044"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000044"
+				item: { count: 1, id: "lastsunrise:apple_bough" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000003F"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:stockpile_switch"
+			}
+			id: "2100000000000060"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				advancement: "lastsunrise:workshop/second_channel"
+				criterion: ""
+				icon: {
+					id: "create:stockpile_switch"
+				}
+				id: "3100000000000060"
+				type: "advancement"
+			}]
+			x: -0.35d
+			y: 6.2d
+		}
+	]
+}

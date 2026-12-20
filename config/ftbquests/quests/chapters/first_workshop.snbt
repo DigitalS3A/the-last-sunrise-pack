@@ -1,0 +1,228 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "first_workshop"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "1100000000000001"
+	images: [ ]
+	order_index: 1
+	quest_links: [
+		{
+			id: "610000000000000B"
+			linked_quest: "210000000000000B"
+			shape: "diamond"
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			id: "6100000000000008"
+			linked_quest: "2100000000000008"
+			shape: "diamond"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			id: "6100000000000009"
+			linked_quest: "2100000000000009"
+			shape: "diamond"
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "610000000000000C"
+			linked_quest: "210000000000000C"
+			shape: "circle"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			id: "610000000000000F"
+			linked_quest: "210000000000000F"
+			shape: "diamond"
+			x: 5.0d
+			y: -2.6d
+		}
+	]
+	quests: [
+		{
+			disable_toast: true
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2100000000000010"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "lastsunrise:workshop/checked_sling"
+				criterion: ""
+				icon: {
+					id: "minecraft:writable_book"
+				}
+				id: "3100000000000010"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2100000000000010"
+				"210000000000000B"
+			]
+			dependency_requirement: "one_completed"
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000001"
+			tasks: [{
+				id: "3100000000000001"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000001"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000002"
+			tasks: [{
+				id: "3100000000000002"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000002"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000003"
+			tasks: [{
+				id: "3100000000000003"
+				item: { count: 1, id: "create:copper_sheet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000003"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:copper_lens"
+			}
+			id: "2100000000000011"
+			tasks: [{
+				id: "3100000000000011"
+				item: { count: 1, id: "lastsunrise:copper_lens" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2100000000000011"
+				"2100000000000005"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "2100000000000006"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				advancement: "lastsunrise:workshop/hatched"
+				criterion: ""
+				icon: {
+					id: "minecraft:amethyst_cluster"
+				}
+				id: "3100000000000006"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000001"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:listening_station"
+			}
+			id: "2100000000000004"
+			tasks: [{
+				advancement: "lastsunrise:workshop/listened"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:listening_station"
+				}
+				id: "3100000000000004"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2100000000000004"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			id: "2100000000000005"
+			tasks: [{
+				id: "3100000000000005"
+				item: { count: 1, id: "lastsunrise:bottled_starlight" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["2100000000000010"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:raw_iron"
+			}
+			id: "2100000000000048"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				id: "3100000000000048"
+				item: { count: 1, id: "minecraft:raw_iron" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.9d
+		}
+	]
+}

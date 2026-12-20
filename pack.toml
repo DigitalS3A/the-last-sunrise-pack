@@ -1,0 +1,13 @@
+name = "The Last Sunrise"
+author = "The Last Sunrise"
+version = "1.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1df2dd49855cf07f5934f78a70704cca09b756ce4bafe9c8a162efa493c5e5f0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

@@ -1,0 +1,480 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "return_trip"
+	group: ""
+	icon: {
+		id: "lastsunrise:ironfall_pan"
+	}
+	id: "1100000000000006"
+	images: [ ]
+	order_index: 5
+	quest_links: [
+		{
+			id: "6100000000000417"
+			linked_quest: "2100000000000017"
+			shape: "circle"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "6100000000000419"
+			linked_quest: "2100000000000019"
+			shape: "circle"
+			x: 1.0d
+			y: 2.3d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["2100000000000017"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:ironfall_pan"
+			}
+			id: "210000000000001E"
+			tasks: [{
+				id: "310000000000001E"
+				item: { count: 1, id: "lastsunrise:ironfall_pan" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000001E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:ironfall_sand"
+			}
+			id: "210000000000001F"
+			tasks: [{
+				id: "310000000000001F"
+				item: { count: 1, id: "lastsunrise:ironfall_sand" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2100000000000019"
+				"210000000000001F"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:listening_station"
+			}
+			id: "2100000000000020"
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				advancement: "lastsunrise:workshop/return_load"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:listening_station"
+				}
+				id: "3100000000000020"
+				type: "advancement"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000001E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:hopper"
+			}
+			id: "2100000000000021"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000021"
+				item: { count: 1, id: "minecraft:hopper" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["210000000000001F"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:encased_fan"
+			}
+			id: "2100000000000022"
+			shape: "circle"
+			tasks: [{
+				id: "3100000000000022"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["2100000000000022"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:deployer"
+			}
+			id: "2100000000000023"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000023"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["2100000000000023"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:track"
+			}
+			id: "2100000000000024"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000024"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["2100000000000024"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:track_station"
+			}
+			id: "2100000000000025"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000025"
+				item: { count: 1, id: "create:track_station" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["2100000000000025"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:schedule"
+			}
+			id: "2100000000000026"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000026"
+				item: { count: 1, id: "create:schedule" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000026"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:portable_storage_interface"
+			}
+			id: "2100000000000027"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000027"
+				item: { count: 1, id: "create:portable_storage_interface" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2100000000000027"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:tide_lantern"
+			}
+			id: "2100000000000028"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				advancement: "lastsunrise:workshop/lit_platform"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:tide_lantern"
+				}
+				id: "3100000000000028"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2100000000000026"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:dropper"
+			}
+			id: "2100000000000029"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000029"
+				item: { count: 1, id: "minecraft:dropper" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000022"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:starwick_exchanger"
+			}
+			id: "210000000000002B"
+			shape: "circle"
+			tasks: [{
+				id: "310000000000002B"
+				item: { count: 1, id: "lastsunrise:starwick_exchanger" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["210000000000002B"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "210000000000002C"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000002C"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.3d
+		}
+		{
+			dependencies: ["2100000000000029"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:comparator"
+			}
+			id: "210000000000003C"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000003C"
+				item: { count: 1, id: "minecraft:comparator" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.3d
+		}
+		{
+			dependencies: ["2100000000000020"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "2100000000000045"
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				advancement: "lastsunrise:workshop/home_sound"
+				criterion: ""
+				icon: {
+					id: "minecraft:glass_bottle"
+				}
+				id: "3100000000000045"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2100000000000022"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:parts_bin"
+			}
+			id: "2100000000000046"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				advancement: "lastsunrise:workshop/measure_stock"
+				criterion: ""
+				icon: {
+					id: "minecraft:shears"
+				}
+				id: "3100000000000046"
+				type: "advancement"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2100000000000046"
+				"2100000000000023"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "2100000000000047"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "3100000000000047"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2100000000000045"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:comparator"
+			}
+			id: "210000000000004C"
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				advancement: "lastsunrise:workshop/mill_call"
+				criterion: ""
+				icon: {
+					id: "minecraft:comparator"
+				}
+				id: "310000000000004C"
+				type: "advancement"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000002B"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:charged_globe"
+			}
+			id: "2100000000000064"
+			shape: "circle"
+			tasks: [{
+				consume_items: false
+				id: "3100000000000064"
+				item: { count: 1, id: "lastsunrise:charged_globe" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"210000000000004C"
+				"2100000000000064"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:charged_globe"
+			}
+			id: "2100000000000065"
+			shape: "hexagon"
+			size: 1.35d
+			tasks: [{
+				advancement: "lastsunrise:workshop/morning"
+				criterion: ""
+				icon: {
+					id: "lastsunrise:glass_globe"
+				}
+				id: "3100000000000065"
+				type: "advancement"
+			}]
+			x: 3.0d
+			y: -6.8d
+		}
+	]
+}

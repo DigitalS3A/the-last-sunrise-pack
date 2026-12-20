@@ -1,0 +1,206 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "engine_house"
+	group: ""
+	icon: {
+		id: "create:controls"
+	}
+	id: "1100000000000007"
+	images: [ ]
+	order_index: 6
+	quest_links: [
+		{
+			id: "6100000000000523"
+			linked_quest: "2100000000000023"
+			shape: "diamond"
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			id: "6100000000000522"
+			linked_quest: "2100000000000022"
+			shape: "diamond"
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			id: "6100000000000525"
+			linked_quest: "2100000000000025"
+			shape: "diamond"
+			x: 5.0d
+			y: 2.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["2100000000000023"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:golden_sheet"
+			}
+			id: "2100000000000034"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000034"
+				item: { count: 1, id: "create:golden_sheet" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2100000000000034"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "2100000000000035"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000035"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2100000000000022"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:powdered_obsidian"
+			}
+			id: "2100000000000036"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000036"
+				item: { count: 1, id: "create:powdered_obsidian" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2100000000000036"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:spout"
+			}
+			id: "2100000000000037"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000037"
+				item: { count: 1, id: "create:spout" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2100000000000037"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:sturdy_sheet"
+			}
+			id: "2100000000000038"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000038"
+				item: { count: 1, id: "create:sturdy_sheet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2100000000000038"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:railway_casing"
+			}
+			id: "2100000000000039"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000039"
+				item: { count: 1, id: "create:railway_casing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"2100000000000035"
+				"2100000000000039"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:controls"
+			}
+			id: "210000000000003A"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "310000000000003A"
+				item: { count: 1, id: "create:controls" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"210000000000003A"
+				"2100000000000025"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:super_glue"
+			}
+			id: "210000000000003B"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "310000000000003B"
+				item: { count: 1, id: "create:super_glue" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}

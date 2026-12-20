@@ -1,0 +1,349 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: "circle"
+	filename: "working_mill"
+	group: ""
+	icon: {
+		id: "create:mechanical_saw"
+	}
+	id: "1100000000000003"
+	images: [ ]
+	order_index: 3
+	quest_links: [
+		{
+			id: "6100000000000208"
+			linked_quest: "2100000000000008"
+			shape: "diamond"
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			id: "6100000000000209"
+			linked_quest: "2100000000000009"
+			shape: "diamond"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "610000000000020A"
+			linked_quest: "210000000000000A"
+			shape: "diamond"
+			x: 0.0d
+			y: 2.55d
+		}
+		{
+			id: "6100000000000206"
+			linked_quest: "2100000000000006"
+			shape: "circle"
+			x: -5.0d
+			y: -2.6d
+		}
+		{
+			id: "6100000000000203"
+			linked_quest: "2100000000000003"
+			shape: "circle"
+			x: -2.5d
+			y: 2.55d
+		}
+		{
+			id: "610000000000021F"
+			linked_quest: "210000000000001F"
+			shape: "circle"
+			x: -5.0d
+			y: 1.68d
+		}
+		{
+			id: "610000000000021D"
+			linked_quest: "210000000000001D"
+			shape: "diamond"
+			x: -0.7d
+			y: -3.9d
+		}
+	]
+	quests: [
+		{
+			dependencies: [
+				"2100000000000003"
+				"2100000000000009"
+			]
+			dependency_requirement: "one_completed"
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:iron_sheet"
+			}
+			id: "210000000000000C"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				consume_items: false
+				count: 10L
+				id: "310000000000000C"
+				item: { count: 1, id: "create:iron_sheet" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000000C"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "210000000000000D"
+			tasks: [{
+				id: "310000000000000D"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.6d
+		}
+		{
+			dependencies: ["210000000000000C"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "210000000000000E"
+			tasks: [{
+				id: "310000000000000E"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.6d
+		}
+		{
+			dependencies: ["2100000000000006"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "210000000000000F"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				advancement: "lastsunrise:workshop/answered"
+				criterion: ""
+				icon: {
+					id: "minecraft:note_block"
+				}
+				id: "310000000000000F"
+				type: "advancement"
+			}]
+			x: -2.5d
+			y: -2.6d
+		}
+		{
+			dependencies: ["210000000000000D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:shaft"
+			}
+			id: "210000000000002E"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 24L
+				id: "310000000000002E"
+				item: { count: 1, id: "create:shaft" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["210000000000000E"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "210000000000002F"
+			shape: "circle"
+			tasks: [{
+				id: "310000000000002F"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"210000000000002E"
+				"210000000000002F"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:stockpile_switch"
+			}
+			id: "2100000000000030"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				id: "3100000000000030"
+				item: { count: 1, id: "create:stockpile_switch" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["210000000000002F"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:polished_rose_quartz"
+			}
+			id: "2100000000000031"
+			shape: "circle"
+			tasks: [{
+				id: "3100000000000031"
+				item: { count: 1, id: "create:polished_rose_quartz" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.95d
+		}
+		{
+			dependencies: ["2100000000000031"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:brass_hand"
+			}
+			id: "2100000000000032"
+			shape: "circle"
+			tasks: [{
+				id: "3100000000000032"
+				item: { count: 1, id: "create:brass_hand" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.95d
+		}
+		{
+			dependencies: [
+				"2100000000000032"
+				"210000000000001F"
+			]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "2100000000000033"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "3100000000000033"
+				item: { count: 1, id: "create:electron_tube" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.95d
+		}
+		{
+			dependencies: ["210000000000001D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "lastsunrise:glow_pear"
+			}
+			id: "2100000000000049"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "3100000000000049"
+				item: { count: 1, id: "lastsunrise:glow_pear" }
+				type: "item"
+			}]
+			x: 1.95d
+			y: -4.67d
+		}
+		{
+			dependencies: ["210000000000001D"]
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "minecraft:honey_bottle"
+			}
+			id: "210000000000004A"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "310000000000004A"
+				item: { count: 1, id: "minecraft:honey_bottle" }
+				type: "item"
+			}]
+			x: 1.95d
+			y: -3.1d
+		}
+		{
+			dependencies: [
+				"2100000000000049"
+				"210000000000004A"
+			]
+			dependency_requirement: "one_completed"
+			hide_details_until_startable: false
+			hide_lock_icon: true
+			hide_until_deps_complete: false
+			hide_until_deps_visible: false
+			icon: {
+				id: "create:limestone"
+			}
+			id: "210000000000004B"
+			optional: true
+			shape: "diamond"
+			tasks: [{
+				consume_items: false
+				count: 16L
+				id: "310000000000004B"
+				item: { count: 1, id: "create:limestone" }
+				type: "item"
+			}]
+			x: 4.9d
+			y: -3.9d
+		}
+	]
+}

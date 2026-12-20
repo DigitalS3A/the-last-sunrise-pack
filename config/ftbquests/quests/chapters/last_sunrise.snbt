@@ -1,0 +1,21 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 260
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "last_sunrise"
+	group: ""
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "1100000000000004"
+	images: [ ]
+	order_index: 0
+	quest_links: [{
+		id: "6100000000000010"
+		linked_quest: "2100000000000010"
+		x: 0.0d
+		y: 0.0d
+	}]
+	quests: [ ]
+}

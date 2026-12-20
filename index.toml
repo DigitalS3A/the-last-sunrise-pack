@@ -1,0 +1,397 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+
+[[files]]
+file = "config/appleskin-client.toml"
+hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
+
+[[files]]
+file = "config/ars_nouveau-client.toml"
+hash = "c505ca63300f760f46e4e6db1d853a522635c796b156bf73c1eec414994f252a"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "4295d4bd1fbb64607a6dda6c2f094991f7a005d1fa26e29bd785143ffa21c1ac"
+
+[[files]]
+file = "config/ars_nouveau-startup.toml"
+hash = "0d44fbcf1c1b361b833e1e0da847d5c5d1ca38f927a55b057e14e13e30ae85fb"
+
+[[files]]
+file = "config/ars_nouveau/doc_data.json"
+hash = "5b55c8b43eaf148f4ab3273a8c0224ca05822603be343ee4261b331d3b104810"
+
+[[files]]
+file = "config/biomesoplenty/biome_toggles.json"
+hash = "3f79878b788cf7a12990f5558e36c56b790e5a311354956f8388ff7512f61938"
+
+[[files]]
+file = "config/biomesoplenty/gameplay.toml"
+hash = "b9abd11468b8f1a0a56024f78e27cc6d79c2cce4cce8754b1ba4f0f44289a741"
+
+[[files]]
+file = "config/biomesoplenty/generation.toml"
+hash = "428c8be557854161e82b21b5654d2865b9b0c53bba969f20398568f94d4ae030"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
+
+[[files]]
+file = "config/fml.toml"
+hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+
+[[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "6ca2d43455326fcfa48feb0c42d817d24276b5145685ccbe55aaa028daa9fb59"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/casting_floor.snbt"
+hash = "85b94e890392ee5ee62948f4a4abc53df246378456f8c09cc0e52dd1fb39ba7c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/engine_house.snbt"
+hash = "bd6f3b2253447b1314866fd1faba97a65a48b0f86a4ec6c4e028e0be55cebe7a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/first_workshop.snbt"
+hash = "a7c17b1be3acb7ee045eedf122f879127d7592ce1a2c69d4ed9d1c1ef4d9b9bb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/last_sunrise.snbt"
+hash = "c73985c6e014ddbe3b7c6fa0e85bebcbf56ec22461d0911b75a97f1264a0695a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/light_in_the_window.snbt"
+hash = "778e342cdeb5bc60fe3a34e5cad7099988f0aa1bc90bba74820b661f09de9cf9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/return_trip.snbt"
+hash = "ad4c9905f7c8d206068789229823480cbc34eb74143e43b8621efcc2a1a6c1a5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/working_mill.snbt"
+hash = "6bdda0a1b56e7c49e6ba19f0e34447ccfdd1b981dcd039892a8b324a8b7b26a4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/workshop_upgrades.snbt"
+hash = "a876dd9fcf9ad3458cbaaa7c6bde311afb07ec24b87f20a076e50875a6df016c"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "667231cb622df43d813f3511f6615abdd018fc7530f05b3f2a9111b07ee3bebe"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "c942e06677a414c821a25f872720d9ea6792437d7e4a29ccab2bc24f3da8700b"
+
+[[files]]
+file = "config/ftbxmodcompat.snbt"
+hash = "9faaecd36d881715e8a89d2c4c092c78f9e24ae0b107531f182c19f5a00a70be"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "ebdf6a020894e33a43ce4beb9635c4ad75ce2db68b0d78603abbc32dba70abbc"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "47b8c3285849d8d9f66cc5f3121a2aee03cafa4324d0e7aa0a30b21885679c1d"
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "7cd8346c67152888336590929344a7389653ec4a361b0d400b7de1ebd9ae83be"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "790e2b23c7930b69686cce0e9b1b2daf4b150c876527e7736684fffb62c8186d"
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "9c6c1c0e70a84a9f59399679f6ff5bc77cc1c39571d0a5453d2afa7d29fbcf51"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "dc31fef7662828027f8efc1db93522fbc6ec7b72e02de8792472ad9ea72a779c"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+
+[[files]]
+file = "config/lootr-client.toml"
+hash = "2e0eed967110c4fb2639f778388f5ea64a82781ccf75cdf43f44a971ed9c6b27"
+
+[[files]]
+file = "config/lootr-common.toml"
+hash = "4723a176b1e5fe7a42013245bb284ad240ba147cc8f3fac3d2d78e12b6f5eb5b"
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+
+[[files]]
+file = "config/parcool-animation.toml"
+hash = "d3eb327d3db7740cd81ff10a65d212bf98445c725eb45de9a4fdf0ea1adb581e"
+
+[[files]]
+file = "config/parcool-client.toml"
+hash = "7d945cc8a902dbe641a293a0f0836d007e11679403eed92cbb875265c1f0fcfc"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "f7053194cccb0500d810cfde74c1f065c8b9e22c0fdd84edc8ce507c24196d5b"
+
+[[files]]
+file = "config/terrablender.toml"
+hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
+
+[[files]]
+file = "config/tfmg-client.toml"
+hash = "592e55dc39e5712a550152e4453442678de8ecc9dea9bcf439bc6385b76b9346"
+
+[[files]]
+file = "config/tfmg-common.toml"
+hash = "e4ec64012f2d70d79706ed2649d2b732eec6c7d6f55a9fd8a1512237c9fc3665"
+
+[[files]]
+file = "config/tfmg-server.toml"
+hash = "4b7435c44809b11e94012356b2e0eafb993146199e735667f58c4d1a0523e6c3"
+
+[[files]]
+file = "config/visualworkbench-client.toml"
+hash = "d4618e607b629668b7f10e8641667c2104799627546173a142f45317f773b7d3"
+
+[[files]]
+file = "mods/apollib-1-2-0-neoforge-21-1.pw.toml"
+hash = "48560af3b7c94abf1bdbccf1e04a594a122c1c9be725b835209ea7959627ea19"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-neoforge-mc1-21-3-0-9.pw.toml"
+hash = "f9a971440bcafcd92b80c682cd4d3d4cf56388ffb3980bbea254188a87968854"
+metafile = true
+
+[[files]]
+file = "mods/architectury-13-0-12-neoforge.pw.toml"
+hash = "5e4ad58758adbec34df4ae497e0c32e815ecaa8bc0a944743e8fae0dc775e5bb"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau-1-21-1-5-14-0.pw.toml"
+hash = "750175b4e0566380b4ea089de9a11f36a5ef9ad6b009076f3056e5dfc709072e"
+metafile = true
+
+[[files]]
+file = "mods/biomesoplenty-neoforge-1-21-1-21-1-0-14.pw.toml"
+hash = "c4e50459869f4fe643658d85edf1917ea6e9821ee0b0c6054115312ef3e5446a"
+metafile = true
+
+[[files]]
+file = "mods/controlling-neoforge-1-21-1-19-0-5.pw.toml"
+hash = "946c5a95e1f546532a07acc2fce8358000b8a66af27612861a39bb67fdcdea5b"
+metafile = true
+
+[[files]]
+file = "mods/create-1-21-1-6-0-10.pw.toml"
+hash = "3062f182df6fad6da1923b1be375729eb091719e58e9e10c6156c07742f7ad50"
+metafile = true
+
+[[files]]
+file = "mods/curios-neoforge-9-6-1-1-21-1.pw.toml"
+hash = "b5aa7a8590af2511ec5473a5230391c7cc17451af2f0861248c5731badc1748a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-neoforge-2101-1-39.pw.toml"
+hash = "26adf5b0194c5abf204c5d52dad7cb17703bcdbaa96eb6f31f03cbe4c70800c5"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-neoforge-2101-1-38.pw.toml"
+hash = "1242ac4237cb1bdbed2769e7990a97dd4cc491a2cb017c0623fb76d69255401f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-neoforge-2101-1-12.pw.toml"
+hash = "a8c6738367c1aaa20c99496dbe8639ea64c562d14cad3ee86bc2ac8e4a485c45"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat-neoforge-21-1-14.pw.toml"
+hash = "add991bb35bff3fd68853d5ad7a5949b7d20a2f0b615425f24b70baa58aaa285"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-neoforge-1-21-1-4-9-5.pw.toml"
+hash = "21be858f2f4143e83bf04aa569f974c55ed79a10894d06de82ce3e76658abb9f"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore-neoforge-1-21-1-2-1-0-2.pw.toml"
+hash = "c5d99de99baa699eb8edea8e8f58bda88ee61101e077657cf1faee405cdbb415"
+metafile = true
+
+[[files]]
+file = "mods/jade-1-21-1-neoforge-15-10-6.pw.toml"
+hash = "642dfcbd79364a849252a07f24369387f1b5fb1b5e445deaafef4971ee8935e8"
+metafile = true
+
+[[files]]
+file = "mods/jadeaddons-1-21-1-neoforge-6-1-2.pw.toml"
+hash = "566ceaec73d6d6d7e5b0c93687671750f843bd735b67e66c8519fed6b9d627d1"
+metafile = true
+
+[[files]]
+file = "mods/jei-1-21-1-neoforge-19-76-1-482.pw.toml"
+hash = "24584f931361a252034398339fa787e578e4be41d7e93c2e357d31e82063d2b0"
+metafile = true
+
+[[files]]
+file = "mods/lastsunrise-dev.pw.toml"
+hash = "43e70f4c12bcb555e8f42c50177cb3cfb93ed96d0c7a1c810248a182fcecd04b"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched-1-8-1-neoforge-21-1.pw.toml"
+hash = "d387630fd1af4644fc03a7fd9658a776b2d8fa1733095c5642ff128a97518bc1"
+metafile = true
+
+[[files]]
+file = "mods/lootr-neoforge-1-21-1-1-11-38-127.pw.toml"
+hash = "578056a74461e5775499149d9d410679e722a70fa67df1eff5c5b43132eb18c8"
+metafile = true
+
+[[files]]
+file = "mods/mezz-config-1-21-1-neoforge-0-7-1-standalone.pw.toml"
+hash = "80150adc7b957b96a4f661773213d04246f0c3d6f8c3a1fa6523d655f0a4b3a9"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks-neoforge-mc1-21-2-26-1.pw.toml"
+hash = "9b37e39b6fe20416997b67de9662962ad252a30177685597d8f8a96b98594a95"
+metafile = true
+
+[[files]]
+file = "mods/parcool-1-21-1-4-0-2-0.pw.toml"
+hash = "9597dbb94ac1a4aa2ecfa9f444bf39ee304d676f5d30efae82d6f100e6a529d5"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v21-1-66-mc1-21-1-neoforge.pw.toml"
+hash = "757daa4a03dde61d270823589c9d692d9b9f6bde63b074ac182b00d3a249d9f5"
+metafile = true
+
+[[files]]
+file = "mods/searchables-neoforge-1-21-1-1-0-2.pw.toml"
+hash = "9ad81149918abc88ab160d0e7fbf1e21810a177371e0712ecd8ed9035db03fc7"
+metafile = true
+
+[[files]]
+file = "mods/sunrise-molds.jar"
+hash = "7d304b1afb92f60d57f77eb86f8c98682376fa64aad4206a63ecd5d5bb80d1a4"
+
+[[files]]
+file = "mods/sunrise-pressure.jar"
+hash = "3d940eadcaf0b9a9b365e52c7e2837e5ed34698138da7cd87a1cbc05fe087da0"
+
+[[files]]
+file = "mods/tectonic-3-0-28-neoforge-21-1.pw.toml"
+hash = "b6a4410fb62e00c262bf66574f3e310c1e13d82656b7ef7bf7fed811bd25c441"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-neoforge-1-21-1-4-1-0-8.pw.toml"
+hash = "06527625bae9cc5ff7ed4544d55a8cec1b9b97d0500b5b00ebe8f1510d560047"
+metafile = true
+
+[[files]]
+file = "mods/tfmg-1-21-1-1-3-3a-community.pw.toml"
+hash = "d86710ce90812b1203d646a1c4d84718adc9012187157d7c589ee1735a3a8212"
+metafile = true
+
+[[files]]
+file = "mods/visualworkbench-v21-1-2-1-21-1-neoforge.pw.toml"
+hash = "c5968d6cef105253d40ae2ddbf02bd36c8dbce041654b7195bdea744e70edccb"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-neoforge-1-21-1-26-6-0.pw.toml"
+hash = "28ab7e8c78dd2fc4c879c9981d6a4e5ff58023cb53561bbd7a8461f94f21cb93"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-neoforge-1-21-1-1-47-0.pw.toml"
+hash = "965b6f06cbc0a5f00ca4f1c8c52e3f1ae0a5607c0695f305716516592310525b"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "2293c416da61dbde60163374ea3093b75b5333112949629075360a2b38bcd697"
+preserve = true

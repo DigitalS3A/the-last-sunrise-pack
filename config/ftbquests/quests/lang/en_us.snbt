@@ -1,0 +1,997 @@
+{
+  "chapter.1100000000000001.title": "The first workshop",
+  "task.3100000000000004.title": "Record the first knocks",
+  "task.3100000000000006.title": "Hatch your Vesper Ray",
+  "quest.2100000000000001.title": "Your first drive",
+  "quest.2100000000000001.quest_subtitle": "Make yourself at home.",
+  "quest.2100000000000001.quest_desc": [
+    "One &eWater Wheel&r can drive a press and a Listening Station. Leave room beside the water for both.",
+    "",
+    "Stand it upright. Run water down one side and attach a &eShaft&r to the hub. If the shaft stays still, check that one side catches more current.",
+    "",
+    "Short on iron? Look for &eIron in the shallows&r above the sling. For early storage, take two barrels to &eStorage Lectern&r in Workshop upgrades.",
+    "",
+    "Click the wheel in &eRecipes&r. In an inventory, hover an item and use &eR&r for recipes or &eU&r for uses."
+  ],
+  "quest.2100000000000002.title": "Put it to work",
+  "quest.2100000000000002.quest_subtitle": "Leave room for a belt.",
+  "quest.2100000000000002.quest_desc": [
+    "Your first sheet will become a lens. Start with a &eMechanical Press&r and a &eDepot&r so you can test one ingot at a time.",
+    "",
+    "Connect the shaft to the side of the press. Center the depot under the head with &eone empty block&r between them.",
+    "",
+    "Leave space on either side of the depot. Later, a belt can take its place without moving the press."
+  ],
+  "quest.2100000000000003.title": "The first sheet",
+  "quest.2100000000000003.quest_subtitle": "Get one copper sheet off the depot.",
+  "quest.2100000000000003.quest_desc": [
+    "Keep one copper ingot whole for the Listening Station. Put another on the depot and wait for the head to lift. Take the sheet with an empty hand.",
+    "",
+    "If the head stays up, follow the shaft back to the wheel. If the shaft turns, check the gap and make sure the ingot is directly under the head.",
+    "",
+    "Save that sheet for the &eCopper-Rimmed Lens&r. You can put the press to work on iron while you set up the station."
+  ],
+  "quest.2100000000000004.title": "The sound of home",
+  "quest.2100000000000004.quest_subtitle": "Listen between the beats.",
+  "quest.2100000000000004.quest_desc": [
+    "Your first reading will tell you what the egg needs. A &eListening Station&r borrows the motion of a shaft without adding stress.",
+    "",
+    "Fit the cushion &edirectly below a turning horizontal Shaft&r. No gap. A cogwheel here will not work.",
+    "",
+    "With an empty hand, use the cushion to seat the egg. Pause a beat. Use it again and stay close for four seconds.",
+    "",
+    "Two rhythms cross the paper. One follows the shaft. The other is a little slower. The shell is healthy, but its light is fading."
+  ],
+  "quest.2100000000000005.title": "The Starwell",
+  "quest.2100000000000005.quest_subtitle": "Look for stars on still water.",
+  "quest.2100000000000005.quest_desc": [
+    "Bring two glass bottles. Fill one with ordinary water and keep the other empty for the Starwell. You can collect either sample first.",
+    "",
+    "Look for a shallow pool with a violet bed and stars moving on the surface. Starbells often grow along the rim.",
+    "",
+    "Right-click the sparkling surface with the empty bottle. Check for &eBottled Starlight&r before you head home. The spring stays full. Come back whenever you need more light.",
+    "",
+    "Follow the bank inland. Springs can form in open grass and under trees."
+  ],
+  "quest.2100000000000006.title": "Open the shutter",
+  "quest.2100000000000006.quest_subtitle": "Three fittings, in any order.",
+  "quest.2100000000000006.quest_desc": [
+    "Seat your egg after its first reading. Fit the &eCopper-Rimmed Lens&r and pour in &eWater&r and &eBottled Starlight&r. Any order works.",
+    "",
+    "When both windows glow, let the shaft turn for a beat. Use an &eempty hand&r and stay close for four seconds. If power fails, the egg keeps its fittings.",
+    "",
+    "A bottle was enough for one hatchling. How did the Lamplighters once guide an entire flock?",
+    "",
+    "Find &eA light in the window&r in the sidebar. Or let your ray listen to a belt press in &eThe working mill&r."
+  ],
+  "chapter.1100000000000002.title": "Workshop upgrades",
+  "quest.210000000000000B.title": "Storage Lectern",
+  "quest.210000000000000B.quest_subtitle": "Optional  /  Search both barrels here.",
+  "quest.210000000000000B.quest_desc": [
+    "Carry &etwo barrels&r. You keep both. Claim the &eStorage Lectern&r, &eBookwyrm Charm&r and &eDominion Wand&r above.",
+    "",
+    "Place the barrels and lectern. Use the &eBookwyrm Charm&r on the lectern to wake your librarian.",
+    "",
+    "With the &eDominion Wand&r, use a barrel and then the lectern. Repeat with the other barrel. Link a barrel twice to remove it.",
+    "",
+    "Split five oak planks between them. Can you craft a boat at the lectern? Leave press supplies unlinked for a reserve."
+  ],
+  "quest.2100000000000007.title": "Room to change your mind",
+  "quest.2100000000000007.quest_subtitle": "Optional  /  Rework a tight corner.",
+  "quest.2100000000000007.quest_desc": [
+    "Right-click a part with your &eWrench&r to turn it. Sneak and right-click to pick it up.",
+    "",
+    "Try a funnel. You can reverse the flow without moving either barrel.",
+    "",
+    "Planning a new branch? Hold a press and look at a turning &eStressometer&r. Hold Shift to compare speeds."
+  ],
+  "quest.2100000000000008.title": "Keep the press fed",
+  "quest.2100000000000008.quest_subtitle": "Optional  /  Let the belt feed the press.",
+  "quest.2100000000000008.quest_desc": [
+    "Leave a stem of kelp growing when you harvest. Inland, click &eKelp&r in Recipes for a way to start a bed with seagrass.",
+    "",
+    "Replace the depot with a &eMechanical Belt&r. Keep one empty block below the press. Set parallel shafts at either end, both pointing across the run.",
+    "",
+    "Use the belt on one shaft, then the other. Power one end. Small cogwheels can bring the drive down from your press.",
+    "",
+    "Try one ingot. It should pause beneath the head and leave as a sheet. Check the direction before placing barrels."
+  ],
+  "quest.2100000000000009.title": "From barrel to barrel",
+  "quest.2100000000000009.quest_subtitle": "Optional  /  Check both arrows.",
+  "quest.2100000000000009.quest_desc": [
+    "Place a barrel just beyond each end of the belt, one block above belt height. Fit &eAndesite Funnels&r to the faces over the belt.",
+    "",
+    "Check the arrows. The first should point out of the supply barrel and the last into the receiving barrel. Use a wrench to reverse either funnel.",
+    "",
+    "Put three ingots into the supply barrel. If three sheets reach the other end without your help, the line is ready for a batch.",
+    "",
+    "Ready for a useful run? Open &eThe working mill&r. Ten iron sheets cover the sheet parts for three upgrades."
+  ],
+  "quest.210000000000000A.title": "A home for the surplus",
+  "quest.210000000000000A.quest_subtitle": "Optional  /  Give bulk stock a home.",
+  "quest.210000000000000A.quest_desc": [
+    "Use an &eItem Vault&r for bulk stock. You cannot open it like a chest, so keep tools and loose parts somewhere you can reach them by hand.",
+    "",
+    "Start with a hopper feeding the vault from above. Put a second hopper below it pointing into a barrel.",
+    "",
+    "Send one sheet through. Once it reaches the barrel, decide where you actually want to pick up sheets. You can run the output there and keep the vault out of the way."
+  ],
+  "chapter.1100000000000003.title": "The working mill",
+  "quest.210000000000000C.title": "Ten sheets before supper",
+  "quest.210000000000000C.quest_subtitle": "Let the press work while you build.",
+  "quest.210000000000000C.quest_desc": [
+    "Feed &eten iron ingots&r into the supply barrel. Save one more for the saw. Make room for a basin while the belt runs.",
+    "",
+    "Collect all &eten Iron Sheets&r together. You keep them. Feeding a depot by hand works too.",
+    "",
+    "Two sheets for the vault, three for the saw and five for the whisk. Already built one? Save the surplus for another storage bay.",
+    "",
+    "If the belt backs up, check the receiving barrel and its funnel arrow. Keep the workshop loaded."
+  ],
+  "quest.210000000000000D.title": "A longer reach",
+  "quest.210000000000000D.quest_subtitle": "Save alloy for longer drives.",
+  "quest.210000000000000D.quest_desc": [
+    "Set a &eMechanical Saw&r blade up. Drive it from the side. Stand beside the blade and leave room for parts to come out.",
+    "",
+    "Save one &eShaft&r. Use it on the little filter slot on the saw. If you skip this, the saw cycles through other cuts, including ladders.",
+    "",
+    "Drop one Andesite Alloy on the running blade. Watch where the six shafts land. Catch the next cut with a &eChute&r beside the saw at blade height. Put a barrel under the chute."
+  ],
+  "quest.210000000000000E.title": "Twice the alloy",
+  "quest.210000000000000E.quest_subtitle": "Make each nugget count.",
+  "quest.210000000000000E.quest_desc": [
+    "Center a &eMechanical Mixer&r over a basin with one empty block between them. Drive its cogwheel from the side. Aim for &e32 RPM&r at the whisk.",
+    "",
+    "If it turns too slowly, use a large cog to drive a smaller one. Each step doubles speed. If the line stalls, add more power or disconnect an idle machine.",
+    "",
+    "Try four andesite and four iron nuggets in the basin. No heat needed. That gives you &efour alloys&r. By hand you would have only two.",
+    "",
+    "Take them to the saw. Set its filter to Shaft before the first cut."
+  ],
+  "quest.210000000000000F.title": "An answering beat",
+  "quest.210000000000000F.quest_subtitle": "Three strokes, then a reply.",
+  "quest.210000000000000F.quest_desc": [
+    "Rest your ray on a &eListening Station&r within 12 blocks of a mechanical press. The cushion can be unpowered.",
+    "",
+    "Send three ingots along a moving belt under the same press. Stay nearby and watch the fins after the third stroke.",
+    "",
+    "Two lifts, a breath, a long note. The little ray can pick out the sound of your workshop. It answers once per visit.",
+    "",
+    "Use the cushion to recall it, or walk 24 blocks away. In &eA light in the window&r, show it a Starbell."
+  ],
+  "task.310000000000000F.title": "Hear the ray answer a belt press",
+  "task.3100000000000010.title": "Check your sling",
+  "quest.2100000000000010.title": "Check your sling",
+  "quest.2100000000000010.quest_subtitle": "Two knocks. A pause. Two more.",
+  "quest.2100000000000010.quest_desc": [
+    "Open your inventory and choose &eVesper egg&r above your gear. The knocks that woke you are coming from inside the shell.",
+    "",
+    "The egg travels safely with you. Look for water and enough room to grow a factory. Start with a &eWater Wheel&r when you like the view.",
+    "",
+    "Follow the middle line and the path through the &eListening Station&r to hatch your egg. Diamonds mark optional work.",
+    "",
+    "Click an item under &eRecipes&r for JEI. Hover it and use your bookmark key to save it. Escape brings you back."
+  ],
+  "quest.2100000000000011.title": "A window for starlight",
+  "quest.2100000000000011.quest_subtitle": "Give the light a way through the shell.",
+  "quest.2100000000000011.quest_desc": [
+    "A bottle can carry starlight home. At the Listening Station the light spreads across the cushion. The egg needs it gathered into one bright point.",
+    "",
+    "Turn the first sheet from your press into a &eCopper-Rimmed Lens&r. Leave a little space under the drive for the cushion.",
+    "",
+    "Bring the lens to the station. It fits after the first reading, even if you have already poured both samples."
+  ],
+  "chapter.1100000000000004.title": "The Last Sunrise",
+  "chapter.1100000000000005.title": "A light in the window",
+  "task.3100000000000012.title": "Show a Starbell to your resting ray",
+  "quest.2100000000000012.title": "The flower opens",
+  "quest.2100000000000012.quest_subtitle": "See what the hatchling has learned.",
+  "quest.2100000000000012.quest_desc": [
+    "Find a &eStarbell&r near a spring, or sneak up to a Hearth Fox and use an empty hand. Hold the flower near silver fish and watch them gather.",
+    "",
+    "Set your ray on the Listening Station. Let it settle. Use the &eStarbell on the cushion&r and wait for the last note. The flower stays with you.",
+    "",
+    "First the outer petals, then the inner ones, then a point of gold. Can you make a lamp that releases light that gently?"
+  ],
+  "quest.2100000000000013.title": "A garden by the mill",
+  "quest.2100000000000013.quest_subtitle": "Keep a cutting of each plant at home.",
+  "quest.2100000000000013.quest_desc": [
+    "Look for &eSilverreed&r on grassy banks and violet &eStarbells&r inland. Bring one of each back to your workshop.",
+    "",
+    "Plant them on grass or dirt. Use &ebone meal&r on a planted stem. A second cutting drops and the first stays rooted.",
+    "",
+    "Hold one flower back for your ray. Take spare reeds to the press. You can start this project before hatching."
+  ],
+  "quest.2100000000000014.title": "Silver under the press",
+  "quest.2100000000000014.quest_subtitle": "A second job for the copper line.",
+  "quest.2100000000000014.quest_desc": [
+    "Let the last metal sheet clear the press. Send a &eSilverreed&r along the belt or put one on a depot.",
+    "",
+    "One stroke leaves &etwo Silver Fibres&r. Save the first pair for a wick.",
+    "",
+    "If paper is running low, keep some reeds whole. Three unpressed stems still make three sheets of paper."
+  ],
+  "quest.2100000000000015.title": "A wick that remembers",
+  "quest.2100000000000015.quest_subtitle": "Make one, then beat that yield.",
+  "quest.2100000000000015.quest_desc": [
+    "Use a Starbell and the first fibres at your bench. The petals leave a line of violet along the braid.",
+    "",
+    "For a batch, try the &eMechanical Mixer&r. Add water to the basin first. One quarter of a bucket and just one fibre stretch each flower to &etwo wicks&r.",
+    "",
+    "Drive the mixer at 32 RPM. No heat needed. Your next stop is the &eImbuement Chamber&r."
+  ],
+  "quest.2100000000000016.title": "A seat for the light",
+  "quest.2100000000000016.quest_subtitle": "Get started with Ars Nouveau.",
+  "quest.2100000000000016.quest_desc": [
+    "&eArchwood&r has blue, purple, red or green leaves. Lone trees stand on dry land almost anywhere, so look around as you explore. Bring home a sapling before you leave one. Save some gold for the &eImbuement Chamber&r.",
+    "",
+    "Set it on a clear floor. Use one lapis or amethyst shard on the chamber. Leave it there until it changes. Use an empty hand to collect the &eSource Gem&r.",
+    "",
+    "You can make your first gem without a jar. A nearby supply of Source speeds things up."
+  ],
+  "quest.2100000000000017.title": "A thread of Source",
+  "quest.2100000000000017.quest_subtitle": "Bring a Starwick to the chamber.",
+  "quest.2100000000000017.quest_desc": [
+    "Place one &eStarwick&r in an empty Imbuement Chamber. No pedestals needed. The braid brightens on its own in about 20 seconds.",
+    "",
+    "Collect the gold &eRadiant Wick&r with an empty hand. Take it back to your press room.",
+    "",
+    "Want it faster? Put a charged &eSource Jar&r beside the chamber. Spending 200 Source cuts the wait to around 5 seconds once the chamber is running."
+  ],
+  "quest.2100000000000018.title": "A lamp with a pulse",
+  "quest.2100000000000018.quest_subtitle": "Read the tide from your workbench.",
+  "quest.2100000000000018.quest_desc": [
+    "Finish a &eTide Lantern&r and place it in the workshop. It gives steady light. Point a comparator away from its base to read the tide from 0 to 15.",
+    "",
+    "Right-click with an &eempty hand&r to switch on its relay. It powers nearby dust while the tide reads 12 or higher. Click again for light only.",
+    "",
+    "Try the switch on a spare redstone lamp before connecting machinery. One full tide takes five minutes."
+  ],
+  "task.3100000000000019.title": "Hear your ray and the lantern together",
+  "quest.2100000000000019.title": "A light in the window",
+  "quest.2100000000000019.quest_subtitle": "A signal your ray can follow home.",
+  "quest.2100000000000019.quest_desc": [
+    "Place the lantern beside the Listening Station, &ewithin three blocks&r. It can stay in light-only mode. No shaft or particular tide required.",
+    "",
+    "Let the ray settle. Use a &eStarbell&r on the occupied cushion. Stay close until the lantern answers.",
+    "",
+    "The flower closes. The light travels the last few feet alone. For the first time, your workshop can call something home.",
+    "",
+    "Somewhere beyond the trees, old railways still cross the valleys. How far could a signal travel along a rail?"
+  ],
+  "quest.210000000000001A.title": "A reserve of light",
+  "quest.210000000000001A.quest_subtitle": "Optional  /  Store a little Source.",
+  "quest.210000000000001A.quest_desc": [
+    "Put a &eSource Jar&r next to the chamber. An empty jar is just a tank. It needs a source of magic nearby.",
+    "",
+    "Make two Source Gems in the chamber while your wheat grows. Keep both for the &eAgronomic Sourcelink&r.",
+    "",
+    "Leave the chamber empty while testing the jar. It is easier to see a charge arrive if nothing draws it away."
+  ],
+  "quest.210000000000001B.title": "The second harvest",
+  "quest.210000000000001B.quest_subtitle": "Optional  /  A second use for the field",
+  "quest.210000000000001B.quest_desc": [
+    "Put an &eAgronomic Sourcelink&r by a Source Jar. Light and water a patch beside it. Start with any seeds you have. Even a row of wheat can charge the jar.",
+    "",
+    "Watch for gold heads of &eWild Tidegrain&r or violet leaves over &eWild Emberroot&r. Pick with an empty hand. Leave the little shoots to grow back.",
+    "",
+    "Plant them beside your first rows. High tide favours the grain and low tide favours the roots. Both grow between tides. Watch for purple light in the jar.",
+    "",
+    "Try another wick. If the jar empties, give the field room to grow.",
+    "",
+    "Once you have brass, set a &eSmart Chute&r to Radiant Wick. Place the chamber on it close to the jar, then a hopper on top. A hopper below can steal the dry wick."
+  ],
+  "quest.210000000000001C.title": "Leave the roots",
+  "quest.210000000000001C.quest_subtitle": "Optional  /  Keep a living cutting.",
+  "quest.210000000000001C.quest_desc": [
+    "Point a &eDispenser&r at a planted Silverreed or Starbell. Load bone meal. Try one pulse with a button. A cutting drops and the plant stays put.",
+    "",
+    "Dig under the soil. Leave one block of dirt between the plant and a &eHopper&r. The next cutting goes straight into the hopper.",
+    "",
+    "A full or powered hopper pauses the harvest and saves the bone meal. Leave the hopper off the dispenser’s redstone line. Pulse again once it has room."
+  ],
+  "quest.210000000000001D.title": "A wet line",
+  "quest.210000000000001D.quest_subtitle": "Optional  /  Bring water to the mixer.",
+  "quest.210000000000001D.quest_desc": [
+    "Fit a &eMechanical Pump&r between an intake pipe and a pipe entering the basin from the side. Put the intake in a renewable pool.",
+    "",
+    "Point the pump arrow at the basin. Use a wrench to reverse it. Run the mixer at &e32 RPM&r and try one Starbell and one Silver Fibre.",
+    "",
+    "Set a &eChute&r one block to the side of the basin and one down. Watch for a spout. A barrel under the chute catches both wicks. A hopper under the basin can steal the inputs.",
+    "",
+    "For a second job, look above the saw in &eThe working mill&r. A pump can turn the harvest into a steady supply of pale stone."
+  ],
+  "chapter.1100000000000006.title": "The return trip",
+  "quest.210000000000001E.title": "A small piece of sky",
+  "quest.210000000000001E.quest_subtitle": "Set an Ironfall Pan outside.",
+  "quest.210000000000001E.quest_desc": [
+    "The old mills sent light uphill. The wagons came back heavy enough to bend the rails. Try it at home first.",
+    "",
+    "Make an &eIronfall Pan&r and set it under open sky. Use an empty hand to check the catch before you spend a wick.",
+    "",
+    "A shore or garden works. On a stony shore or a mountain the pan can catch twice as much. Look for an &e8&r in the reading."
+  ],
+  "quest.210000000000001F.title": "Black snow",
+  "quest.210000000000001F.quest_subtitle": "Bring home the first catch.",
+  "quest.210000000000001F.quest_desc": [
+    "Use a &eRadiant Wick&r on the pan. The little flame draws iron out of the night. Give it about 30 seconds in a loaded area.",
+    "",
+    "Use an empty hand to collect the dark grains. One wick draws four sand on ordinary ground or eight at a rich site.",
+    "",
+    "Keep one grain for your ray. A furnace gives one iron nugget per sand. A fan and water give you four."
+  ],
+  "task.3100000000000020.title": "Show your ray the first catch",
+  "quest.2100000000000020.title": "The return trip",
+  "quest.2100000000000020.quest_subtitle": "A familiar note in the first load.",
+  "quest.2100000000000020.quest_desc": [
+    "Bring the sand back to the window where the flower opened. Let your ray settle on the Listening Station.",
+    "",
+    "Use &eIronfall Sand&r on the cushion. Watch the grains rise at the sound of its voice. You keep the whole sample.",
+    "",
+    "The old railway brought iron down from the ridges. What did the rays follow on the climb back up?"
+  ],
+  "quest.2100000000000021.title": "A full pan waits",
+  "quest.2100000000000021.quest_subtitle": "Optional  /  Supply a second batch.",
+  "quest.2100000000000021.quest_desc": [
+    "Run a hopper into the &eside&r of the pan for wicks. Keep the sky above clear. Put a second hopper underneath, facing into a barrel.",
+    "",
+    "Try two wicks. The next one stays outside until the last grain leaves the pan. A roof stops collection and saves the wick.",
+    "",
+    "Read the pan with a comparator. Empty gives 0, a wick gives 1 and a finished catch gives 15. Try a lamp that tells you when the wagon can leave."
+  ],
+  "quest.2100000000000022.title": "A wash of silver",
+  "quest.2100000000000022.quest_subtitle": "Sunrise  /  Wash the catch at home.",
+  "quest.2100000000000022.quest_desc": [
+    "Blow air from an &eEncased Fan&r through water toward the top of a depot. Box the water in and place an &eopen fence gate&r between it and the depot to keep the floor dry.",
+    "",
+    "Set one Ironfall Sand on the depot. Mist should drift over it. If it stays dark, reverse the fan and check the height of the air stream.",
+    "",
+    "Four nuggets from one grain. Wash the sand at home. Save some dry if you want to try &eA second hand&r in The working mill."
+  ],
+  "quest.2100000000000023.title": "Two hands and a press",
+  "quest.2100000000000023.quest_subtitle": "Optional  /  Lay out a track line.",
+  "quest.2100000000000023.quest_desc": [
+    "Looking for your first &eDeployer&r? Follow the brass branch in The working mill. Try fitting one cogwheel before starting a batch.",
+    "",
+    "Set two &eDeployers&r above a belt, hands pointing down. Leave a block of air below each hand housing. Put a Mechanical Press last, with the same gap.",
+    "",
+    "Put the hands in use mode. Give each an &eiron or zinc nugget&r. You can mix them. Pass a stone slab down the belt and watch each hand fit one rail.",
+    "",
+    "Short on stone? A stonecutter turns one Limestone into two &eCut Limestone Slabs&r. Both work as sleepers. See Stone from the garden for a renewable supply.",
+    "",
+    "Only have one Deployer? Run it above a depot. Give it two nuggets and let it fit both rails. Move the unfinished piece to the press."
+  ],
+  "quest.2100000000000024.title": "Where the rails begin",
+  "quest.2100000000000024.quest_subtitle": "Optional  /  Finish one piece of track.",
+  "quest.2100000000000024.quest_desc": [
+    "Collect a finished &eTrain Track&r. If the unfinished piece passes the press, check the second hand for nuggets and watch which way the belt moves.",
+    "",
+    "One ordinary catch can supply the iron for eight pieces of track. A rich catch can supply sixteen. Leave room by the wash floor for a return platform.",
+    "",
+    "Try carrying the first shipment yourself. When the walk starts to wear, open &eThe engine house&r for a guide to the parts for a small train."
+  ],
+  "quest.2100000000000025.title": "Two ends of a line",
+  "quest.2100000000000025.quest_subtitle": "Optional  /  Make a Train Station.",
+  "quest.2100000000000025.quest_desc": [
+    "Choose a journey worth repeating. A pan on a rich ridge can catch twice as much as one in your yard. Leave the washing and pressing at home.",
+    "",
+    "Set a &eTrain Station&r at each end. Give the stops distinct names. Check that the assembly zones point toward each other.",
+    "",
+    "At home, open assembly mode. Use a Train Casing on the first marked rail for a bogey. Give it a deck and a barrel. Glue the wagon together."
+  ],
+  "quest.2100000000000026.title": "The night shift",
+  "quest.2100000000000026.quest_subtitle": "Optional  /  Make a Train Schedule.",
+  "quest.2100000000000026.quest_desc": [
+    "A reversing train needs controls for both directions. Face two sets of &eTrain Controls&r toward a single Blaze Burner with a blaze inside. Glue them to the deck.",
+    "",
+    "Assemble the train. Set a repeating &eTrain Schedule&r with both stop names. Try eight seconds at home and ten at the ridge. Give it to the burner.",
+    "",
+    "Watch one empty circuit. If the train reaches the ridge and stays there, check the second set of controls and the orientation of the station."
+  ],
+  "quest.2100000000000027.title": "A gap of one block",
+  "quest.2100000000000027.quest_subtitle": "Optional  /  Make a storage interface.",
+  "quest.2100000000000027.quest_desc": [
+    "With the train disassembled, glue a &ePortable Storage Interface&r to the wagon. Face it with another on the platform. Leave one air block between them.",
+    "",
+    "At home, feed wicks through the platform side. Put a Smart Chute underneath, filtered to &eIronfall Sand&r. At the ridge, filter the chute to &eRadiant Wick&r instead.",
+    "",
+    "Send wicks into the side of the pan. Feed its catch back to the train through a lower pair of interfaces. Leave the sky above the pan clear."
+  ],
+  "task.3100000000000028.title": "Have your scheduled train stop under a Tide Lantern",
+  "quest.2100000000000028.title": "A light on the platform",
+  "quest.2100000000000028.quest_subtitle": "Optional  /  Call at a lit stop.",
+  "quest.2100000000000028.quest_desc": [
+    "The old lamps marked places where the night still stirred. Sneak and place a &eTide Lantern&r on top of the far Train Station. Leave its redstone switch off.",
+    "",
+    "Press &eF3 + G&r. Keep the station, stopped wagon, dock and pan inside one chunk. While you’re in the Overworld, your scheduled train wakes that stop for up to 15 seconds.",
+    "",
+    "Send a wick and head home. The first visit starts the catch. On the next visit after 30 seconds, look for sand on the return train."
+  ],
+  "quest.2100000000000029.title": "One wick per stop",
+  "quest.2100000000000029.quest_subtitle": "Optional  /  Meter the outgoing load.",
+  "quest.2100000000000029.quest_desc": [
+    "A fast workshop can fill a wagon with spare wicks and leave no room for the catch. Let the train ask for one wick each time it comes home.",
+    "",
+    "Read the home Train Station with a &eComparator&r. Point its output through a Repeater at a &eDropper&r holding Radiant Wicks. Try the longest delay.",
+    "",
+    "Aim the dropper sideways into a barrel above the loading hopper. Keep the hopper out from under the dropper or it will pull out the whole supply."
+  ],
+  "quest.210000000000002A.title": "Is the water moving?",
+  "quest.210000000000002A.quest_subtitle": "Optional  /  Read the flow at a glance.",
+  "quest.210000000000002A.quest_desc": [
+    "You can see a pump turning from across the room. A full basin can leave it spinning with nowhere to send the water.",
+    "",
+    "Fit a &eWater Sight Glass&r in a vertical stretch. Feed the top and draw from the bottom. Blue means water is waiting. Gold means water has just left through the pipe.",
+    "",
+    "Use an empty hand to read the total. A &eComparator&r gives a full signal while water moves and for one second after it stops. Try it on a lamp by your workbench."
+  ],
+  "quest.210000000000002B.title": "Heat from the garden",
+  "quest.210000000000002B.quest_subtitle": "Sunrise  /  Keep one bucket moving.",
+  "quest.210000000000002B.quest_desc": [
+    "Your ray knows the rhythm of your press. Now you can run it on light from your garden. Keep a little &eIronfall Sand&r for the lenses. For the Brass Casing, start with &eA hotter basin&r in The working mill.",
+    "",
+    "Join the gold outlet on a &eStarwick Exchanger&r to its blue inlet with a short pipe. Point a Mechanical Pump toward blue. Your first water wheel can turn it.",
+    "",
+    "Use a water bucket on the exchanger. The same water comes back to cool the lenses. Open &eSteam for the press&r to see where the boiler gets its water."
+  ],
+  "quest.210000000000002C.title": "Steam for the press",
+  "quest.210000000000002C.quest_subtitle": "Optional  /  Put the heat to work.",
+  "quest.210000000000002C.quest_desc": [
+    "Stack four &eFluid Tanks&r on the exchanger. Feed them from a pool with a second pump at 32 RPM. Two large cogs driving smaller ones in turn can get you there from 8 RPM.",
+    "",
+    "Fit a &eSteam Engine&r to the side. Leave one block of air before the shaft. Hold W over the engine to see the connection.",
+    "",
+    "Load a Radiant Wick, then press a button on the exchanger for 90 seconds of heat. If flow stops, the charge waits. Catch the &eStarwick&r in a hopper below and imbue it again."
+  ],
+  "quest.210000000000002D.title": "Six within reach",
+  "quest.210000000000002D.quest_subtitle": "Optional  /  Save a spot for one stack.",
+  "quest.210000000000002D.quest_desc": [
+    "Put a &eParts Bin&r by your bench. Use a stack of shafts on it. The first delivery sets the label. You can see how many are left from across the room.",
+    "",
+    "Use an &eempty hand&r for six parts. Sneak to take all. Even at zero the bin saves the space for shafts. Sneak and use an empty hand again to clear the label.",
+    "",
+    "Use the &eDominion Wand&r on the bin, then your Storage Lectern. Now your Bookwyrm can reach the whole stack.",
+    "",
+    "To keep a few parts back, put that many in the bin and use &eShears&r. The gold number stays behind when a hopper pulls from below. Use shears again to undo it."
+  ],
+  "quest.210000000000002E.title": "An order for twenty-four",
+  "quest.210000000000002E.quest_subtitle": "Optional  /  Keep the next expansion handy.",
+  "quest.210000000000002E.quest_desc": [
+    "Collect &e24 Shafts&r at once. You keep them. That is three trips to the bench if you craft eight at a time.",
+    "",
+    "Try the same order with four andesite and four iron nuggets. Mix them in a basin. Set the saw filter to &eShaft&r and feed the four alloys through a hopper above it.",
+    "",
+    "A chute beside the saw can deliver each cut to a &eParts Bin&r below. Six, twelve, eighteen, twenty-four. Take six to your next build. What would tell the saw to start again?"
+  ],
+  "quest.210000000000002F.title": "A hotter basin",
+  "quest.210000000000002F.quest_subtitle": "Sunrise  /  Bring heat back to the mill.",
+  "quest.210000000000002F.quest_desc": [
+    "The next upgrade lets the mill decide when to stop. Wait until you feel ready to visit the Nether. Bring back some &eNether Quartz&r for the controls.",
+    "",
+    "Take an &eEmpty Blaze Burner&r to a fortress. Use it on a blaze or directly on its spawner. Bring the filled burner home and set it under your mixing basin.",
+    "",
+    "Feed it coal. Mix copper and zinc ingots over the flame. You get two &eBrass Ingots&r each time. Use one on a stripped log for a &eBrass Casing&r. Save four for a hand."
+  ],
+  "quest.2100000000000030.title": "Enough for now",
+  "quest.2100000000000030.quest_subtitle": "Optional  /  Let stock control the saw.",
+  "quest.2100000000000030.quest_desc": [
+    "Put a &eClutch&r in the drive to the saw. Power it with a lever. Check that only the blade stops, then remove the lever.",
+    "",
+    "Fit a &eThreshold Switch&r to the bin, dial facing out. Run redstone dust to the clutch. Count individual items. Set the upper mark to &e24&r and the lower to &e8&r.",
+    "",
+    "Feed seven alloys into an empty line. At 24 shafts the blade stops. Take six twice. Still quiet. Take six more and listen. The next cut starts on its own.",
+    "",
+    "A cut delivers six together. If you leave eight in the bin, expect the next run to finish at 26."
+  ],
+  "quest.2100000000000031.title": "A polished crystal",
+  "quest.2100000000000031.quest_subtitle": "Sunrise  /  Make your first Electron Tube.",
+  "quest.2100000000000031.quest_desc": [
+    "A Deployer needs a tiny switch to tell its hand when to move. Keep an &eIron Sheet&r from the press and turn one piece of your Nether Quartz into &eRose Quartz&r.",
+    "",
+    "Put the pink crystal in your off hand. Hold &eSand Paper&r in your main hand and use it until the grit falls away. Look for the polished crystal in your inventory.",
+    "",
+    "Make the first &eElectron Tube&r at your bench. Save it for a Deployer. Once the hand can fit a crystal for you, there is another use for the dark sand from your pan."
+  ],
+  "quest.2100000000000032.title": "A hand at the bench",
+  "quest.2100000000000032.quest_subtitle": "Sunrise  /  Try a single cogwheel.",
+  "quest.2100000000000032.quest_desc": [
+    "Press four brass ingots into sheets for a &eBrass Hand&r. Combine it with your first tube to build a Deployer. One is plenty to start.",
+    "",
+    "Point the &eDeployer&r down at a Depot. Leave one air block between them. Drive the housing from the side. You can use the slow shaft from your water wheel.",
+    "",
+    "Use a plank on the palm. Set a Shaft on the Depot. Look for a &eCogwheel&r. If the hand waits, check its filter and remove any redstone signal."
+  ],
+  "quest.2100000000000033.title": "A second hand",
+  "quest.2100000000000033.quest_subtitle": "Optional  /  Save two sheets.",
+  "quest.2100000000000033.quest_desc": [
+    "Before you wash the next catch, set aside two portions of &eIronfall Sand&r. Each one has just enough iron to hold a polished crystal.",
+    "",
+    "Give the Deployer dry sand instead of a plank. Put one &ePolished Rose Quartz&r on the Depot below. It comes back as a tube. Collect it and repeat.",
+    "",
+    "Carry &etwo Electron Tubes&r at once. Tubes from your bench count too. Keep one for the saw controls and the other for a second Deployer on the track line."
+  ],
+  "quest.2100000000000034.title": "A finer touch",
+  "quest.2100000000000034.quest_subtitle": "Optional  /  Press a Golden Sheet.",
+  "quest.2100000000000034.quest_desc": [
+    "The hands that fitted your rails can build the controls for a train. Start with a single &eGolden Sheet&r from the press.",
+    "",
+    "Use a downward Deployer with one air block above a Depot. Give the hand a &eCogwheel&r and set the sheet below. Watch the first gear seat itself.",
+    "",
+    "Feed the same hand a &eLarge Cogwheel&r next, then an &eIron Nugget&r. That makes one pass. For a busy line, give each part its own hand."
+  ],
+  "quest.2100000000000035.title": "Five turns",
+  "quest.2100000000000035.quest_subtitle": "Optional  /  Finish a Precision Mechanism.",
+  "quest.2100000000000035.quest_desc": [
+    "Run the same piece through all three hands &efive times&r. Look at its Depot to see the pass and the next part. You can refill an empty hand mid-pass.",
+    "",
+    "After the fifteenth operation there is an &e80% chance&r of a Precision Mechanism. A clock or a loose cog means the run finished too.",
+    "",
+    "Sort the other outputs before the next pass. Save two mechanisms for the controls. Let your resting ray hear one at the &eListening Station&r."
+  ],
+  "quest.2100000000000036.title": "Black glass",
+  "quest.2100000000000036.quest_subtitle": "Optional  /  Collect Powdered Obsidian.",
+  "quest.2100000000000036.quest_desc": [
+    "The first train needs a skin that can take the heat. Try leaving a &eMagma Block&r in the wash from your fan. Collect the obsidian.",
+    "",
+    "Set one obsidian in an &eImbuement Chamber&r for one powder. Give it about forty seconds, or put a Source Jar nearby to spend 400 Source and finish sooner.",
+    "",
+    "For a steady order, build &eCrushing Wheels&r. They give you the powder and have a 75% chance to return the block. Send it around again."
+  ],
+  "quest.2100000000000037.title": "A measured pour",
+  "quest.2100000000000037.quest_subtitle": "Optional  /  Set up a Spout.",
+  "quest.2100000000000037.quest_desc": [
+    "Set a &eSpout&r above a Depot with one block of air between. Run a Fluid Pipe from an &eItem Drain&r to a Mechanical Pump and another from the pump to the Spout.",
+    "",
+    "Drive the pump. Check its arrow points toward the Spout. Use a wrench on the pump to reverse it if needed.",
+    "",
+    "Use a lava bucket on the Drain. Watch the lava travel to the Spout. If the Drain stays full, check the direction and the pipe joints."
+  ],
+  "quest.2100000000000038.title": "Two beats",
+  "quest.2100000000000038.quest_subtitle": "Optional  /  Collect a Sturdy Sheet.",
+  "quest.2100000000000038.quest_desc": [
+    "Put one &ePowdered Obsidian&r on the Depot under the Spout. A pour takes half a bucket. Save the other half for the next sheet.",
+    "",
+    "Move the soft sheet under your &eMechanical Press&r. Use a Depot with the usual air gap. Leave it there for &etwo strokes&r before taking it.",
+    "",
+    "Look at the Depot to check how many strokes remain. If you use a belt instead, let the sheet reach a second press or loop it back for another hit."
+  ],
+  "quest.2100000000000039.title": "A skin of stone",
+  "quest.2100000000000039.quest_subtitle": "Optional  /  Fit a Train Casing.",
+  "quest.2100000000000039.quest_desc": [
+    "Set down a &eBrass Casing&r. Use a Sturdy Sheet on its face, then mine the finished &eTrain Casing&r. Make four for a small shuttle.",
+    "",
+    "One casing makes &eboth stations&r. Two go into the controls. Keep the fourth in your pocket for the bogey, the wheels under the deck.",
+    "",
+    "Save a fifth sheet for the schedules. Three full buckets give you enough lava for the whole order with half a bucket to spare."
+  ],
+  "quest.210000000000003A.title": "Back the way you came",
+  "quest.210000000000003A.quest_subtitle": "Optional  /  Carry two Train Controls.",
+  "quest.210000000000003A.quest_desc": [
+    "A train can come home on the same track. Build &etwo sets of Train Controls&r and carry them together before you place them.",
+    "",
+    "Leave room on the deck for a &eBlaze Burner&r with a blaze inside. Aim both sets of controls inward, one on either side of the burner.",
+    "",
+    "If the line grows into a loop, you can drive in one direction. The second set is for the trip back along a dead end."
+  ],
+  "quest.210000000000003B.title": "Ready for the rails",
+  "quest.210000000000003B.quest_subtitle": "Optional  /  Pack Super Glue.",
+  "quest.210000000000003B.quest_desc": [
+    "Bring &eSuper Glue&r, the spare casing, a deck, a barrel, both controls and the filled burner. Take one schedule. You can leave the other three at home.",
+    "",
+    "At the station, return to &eTwo ends of a line&r in The return trip. Use assembly mode to place the bogey. Glue the deck to it and include every fitting.",
+    "",
+    "Use &eThe night shift&r for the first empty run. Listen for the wheels coming back. Soon the mill can keep washing sand while you build."
+  ],
+  "chapter.1100000000000007.title": "The engine house",
+  "quest.210000000000003C.title": "One wick per delivery",
+  "quest.210000000000003C.quest_subtitle": "Optional  /  Let the sand call for light",
+  "quest.210000000000003C.quest_desc": [
+    "For a slower shuttle, disconnect the station signal. Put a &eHopper&r under the Smart Chute that sorts Ironfall Sand into your store.",
+    "",
+    "Read that hopper with the comparator. Keep the repeater and sideways dropper. Put one wick in the staging barrel to start.",
+    "",
+    "The first grain orders another wick. Let the hopper drain between loads. A full store can still send one last wick. Check the wagon and pan before adding more."
+  ],
+  "quest.210000000000003D.title": "Around the field",
+  "quest.210000000000003D.quest_subtitle": "Optional  /  Bread and Source",
+  "quest.210000000000003D.quest_desc": [
+    "Alternate a seed crop and a root crop. Try wheat beside Emberroot. You can change one row at a time as you find new plants.",
+    "",
+    "Turn a water wheel’s shaft upward with a &eVertical Gearbox&r. Set a &eMechanical Bearing&r facing up at soil level and build an arm across the field.",
+    "",
+    "Glue harvesters along the front of the arm at crop height. Start the bearing. The blades should lead as it turns. Ripe crops spring back as seedlings."
+  ],
+  "quest.210000000000003E.title": "Off the turning arm",
+  "quest.210000000000003E.quest_subtitle": "Optional  /  A pause at the field edge",
+  "quest.210000000000003E.quest_desc": [
+    "Glue a barrel and a &ePortable Storage Interface&r to the arm. Point the port out past the tip. Stand a second port at the field edge facing in.",
+    "",
+    "Leave &eone block of air&r between their faces as the arm comes round. Run a hopper under the fixed port into a barrel. Watch for a brief stop.",
+    "",
+    "Work nearby while the field grows. If you spot ripe heads against the axle after a pass, pick them by hand. The blades can miss that inner ring."
+  ],
+  "quest.210000000000003F.title": "The gardener’s share",
+  "quest.210000000000003F.quest_subtitle": "Optional  /  Keep the flour for bread",
+  "quest.210000000000003F.quest_desc": [
+    "Keep the grain for bread. Mix spare seeds and roots with water to supply three portions of &eBone Meal&r. Check Mixing under Recipes to see which crops work together.",
+    "",
+    "One Tidegrain Seed does the work of two wheat seeds. Two Emberroots replace three carrots. You can burn a spare pair in the furnace instead.",
+    "",
+    "For a planting reserve, give each crop a &eParts Bin&r. Mark the amount to keep with shears before fitting a hopper below. Feed the excess into the basin from the side.",
+    "",
+    "Run the mixer at &e32 RPM&r without heat. Collect the meal before switching jobs. A short batch waits in the bowl until the last crop goes in.",
+    "",
+    "Try three pulses in the garden, one on Silverreed and two on Starbells. Press the reed and mix the fibre with the blooms. Will four wicks reach the chamber?"
+  ],
+  "quest.2100000000000040.title": "Back to the soil",
+  "quest.2100000000000040.quest_subtitle": "Optional  /  A quiet corner for scraps",
+  "quest.2100000000000040.quest_desc": [
+    "Keep a pouch of seeds for planting. While the wheel is busy, feed the rest through a hopper into the top of a &eComposter&r.",
+    "",
+    "Put a second hopper underneath to collect bone meal. Some seeds leave the level where it was. Let the pile fill and ripen.",
+    "",
+    "Give the meal to your flower dispenser. Once you have carrots or Emberroot, try &eThe gardener’s share&r for a predictable batch in the mixer."
+  ],
+  "quest.2100000000000041.title": "The fox keeps its pear",
+  "quest.2100000000000041.quest_subtitle": "Optional  /  A little light for the kitchen",
+  "quest.2100000000000041.quest_desc": [
+    "Look for a Hearth Fox in a grove. Sneak close and offer a &eplain apple&r. Watch your hand.",
+    "",
+    "Give the fox a minute between apples. You can still search for a Starbell with an empty hand. The fox keeps its own fruit.",
+    "",
+    "The cooks at Millreach knew another place to look. A warm pipe, just past the return window. Why were they one bowl short?",
+    "",
+    "Back home, put an apple in an &eImbuement Chamber&r. Give it time, or move a Source Jar close. You can ripen the whole harvest here."
+  ],
+  "quest.2100000000000042.title": "Toast for the journey",
+  "quest.2100000000000042.quest_subtitle": "Optional  /  A bite before the train",
+  "quest.2100000000000042.quest_desc": [
+    "For a small field, put a &eMillstone&r by the kitchen. A head of Tidegrain always gives two flour. Wheat works too. Wash the flour into dough and bake it.",
+    "",
+    "You can make your first serving by hand. If the orchard is young, save the next pear for the machine.",
+    "",
+    "With brass, put a loaf on a Depot. Give the pear to a downward &eDeployer&r with one air block below its hand. It divides the loaf into two servings."
+  ],
+  "quest.2100000000000043.title": "Six for the road",
+  "quest.2100000000000043.quest_subtitle": "Optional  /  Let the counter refill",
+  "quest.2100000000000043.quest_desc": [
+    "Fit a &eSmart Chute&r set to Glow Pear Toast under the Depot. Put a Parts Bin under the chute. Feed bread from the side and fruit into the hand from above.",
+    "",
+    "Read the bin with a &eThreshold Switch&r. Count items, stop at six and restart at two. Wire it to a Clutch on the shaft that turns the hand.",
+    "",
+    "Give the counter time to fill. Take six with an empty hand. Listen for the gears as you leave. Will there be another six when you get back?"
+  ],
+  "quest.2100000000000044.title": "An orchard under the eaves",
+  "quest.2100000000000044.quest_subtitle": "Optional  /  Apples by the kitchen door",
+  "quest.2100000000000044.quest_desc": [
+    "Gather an oak or dark oak sapling. You can grow your own apples before you find one in the woods. Hang an &eApple Bough&r beneath a log.",
+    "",
+    "Set a torch or lantern nearby. The flowers grow faster at high tide. If they stay closed, look at the branch to check the light.",
+    "",
+    "Pick the &ered apple&r with an empty hand. Leave the branch for the next crop. A moving Mechanical Harvester can pick a row for you."
+  ],
+  "quest.2100000000000045.title": "The Sound of Home",
+  "quest.2100000000000045.quest_subtitle": "What would guide you back in the dark?",
+  "quest.2100000000000045.quest_desc": [
+    "Your ray remembers the Starbell by your window. Use an &eempty glass bottle&r on the cushion while your ray rests there. Listen for the chime.",
+    "",
+    "Let the fins settle. Use the bottle again to pick another sound your ray knows. &eQuiet&r turns the welcome off. You keep the bottle.",
+    "",
+    "Go more than &e24 blocks&r from home. Set your ray on the same cushion when you return. How far could that call travel over a dark sea?",
+    "",
+    "Any familiar sound will do. Somewhere along the shore, an old bell still answers the tide. The Bell House once rang for every delivery."
+  ],
+  "task.3100000000000045.title": "Choose a sound for your ray",
+  "task.3100000000000046.title": "Copy a reserve with shears",
+  "quest.2100000000000046.title": "Iron for the bench",
+  "quest.2100000000000046.quest_subtitle": "Optional  /  Keep two ingots within reach",
+  "quest.2100000000000046.quest_desc": [
+    "The railway could take every nugget you wash. Put &eshears in your offhand&r. Hold a stack of iron nuggets and use it on a Parts Bin. Try 18 for two ingots.",
+    "",
+    "The gold mark copies the count. You keep the stack. Put the shears away and use the nuggets again to fill the bin.",
+    "",
+    "Set a &eSmart Chute&r under your wash depot. Filter for iron nuggets and put the bin below it. Only the spare iron can leave through the bottom."
+  ],
+  "quest.2100000000000047.title": "Both hands full",
+  "quest.2100000000000047.quest_subtitle": "Optional  /  An order for sixteen tracks",
+  "quest.2100000000000047.quest_desc": [
+    "Run a &eChute&r from the bin into a double chest. Put a hopper under each half. Feed a different Deployer from each hopper.",
+    "",
+    "With your reserve full, wash &eeight Ironfall Sand&r together. Check both hands for sixteen nuggets each before you send the stone slabs.",
+    "",
+    "Collect sixteen tracks. Keep them for the next bend. If one hand runs dry, check for a locked hopper or an odd nugget left from the last order."
+  ],
+  "quest.2100000000000048.title": "Iron in the shallows",
+  "quest.2100000000000048.quest_subtitle": "Optional  /  A glint below the water",
+  "quest.2100000000000048.quest_desc": [
+    "Walk the shore and watch for &eamber sparks&r above the shallows. Look straight down for iron beside a patch of Glow Lichen.",
+    "",
+    "Use a &eStone Pickaxe&r. Follow the seam down and sideways. Keep the andesite for your shafts. Raw Iron from a cave counts too.",
+    "",
+    "Budget &e11 iron ingots&r and &e10 andesite&r for the wheel, press and depot. Add three iron for a bucket if you want to carry water home."
+  ],
+  "quest.2100000000000049.title": "Honey under the press",
+  "quest.2100000000000049.quest_subtitle": "Optional  /  An orchard route to limestone",
+  "quest.2100000000000049.quest_desc": [
+    "For a pale stone floor, you can grow the first ingredient. Set aside &efour Glow Pears&r. Ripen apples in an Imbuement Chamber or visit a Hearth Fox.",
+    "",
+    "Fit a &eBasin&r two blocks below a turning Mechanical Press. Leave the gap open. A pear and two Starbells give 250 mB of honey. Keep the basin dry.",
+    "",
+    "Point a pump away from the basin. Start it before feeding the next three batches. Follow &eStone from the garden&r to see where to run the pipe.",
+    "",
+    "Already keeping bees? Take the bottle path instead. Either route will do."
+  ],
+  "quest.210000000000004A.title": "A place for bees",
+  "quest.210000000000004A.quest_subtitle": "Optional  /  A bottle route to limestone",
+  "quest.210000000000004A.quest_desc": [
+    "Set aside &efour Honey Bottles&r for your mill. You can skip this wait if you press Glow Pears instead.",
+    "",
+    "Grow oak or birch saplings within two blocks of a Starbell. A nest can appear as the tree grows. Leave the entrance clear and flowers nearby.",
+    "",
+    "When honey drips, pulse a Dispenser facing the nest with one glass bottle inside. Take the filled bottle out before the next pulse.",
+    "",
+    "Feed a hopper into the &eside&r of an Item Drain. Leave the opposite side open. Set a second hopper one block lower to catch the empties. Pump the honey out."
+  ],
+  "quest.210000000000004B.title": "Stone from the garden",
+  "quest.210000000000004B.quest_subtitle": "Optional  /  A supply of pale stone",
+  "quest.210000000000004B.quest_desc": [
+    "After either harvest, collect &esixteen Limestone&r. Mined stone counts too. Cut the batch into slabs for &e32 tracks&r or keep the stone for a pale border round the mill.",
+    "",
+    "Aim a turning &eMechanical Drill&r at an empty space over a hopper. Enclose a straight channel across its face with glass.",
+    "",
+    "Two blocks to the right of that space, pump 1,000 mB of honey out of an open pipe. Give it a one-block dip on the way to the drill.",
+    "",
+    "Wait for the honey to flow. Add lava one block to the left of the drill face. The drill cuts fresh stone each time the flows meet."
+  ],
+  "quest.210000000000004C.title": "The mill calls back",
+  "quest.210000000000004C.quest_subtitle": "Hear the first piece reach the barrel.",
+  "quest.210000000000004C.quest_desc": [
+    "You taught your ray the sound of home. Give the mill a way to call you back when the first piece comes off the line.",
+    "",
+    "Put an empty &ebarrel&r where you collect your work. Place a &eComparator&r next to it, facing away from the barrel. Put the Listening Station against the single torch at its tip. No Nether Quartz for a Comparator yet? Read &eA hotter basin&r in The working mill first.",
+    "",
+    "Let your ray settle on the cushion. Send one item into the barrel. Listen for your tune and watch for two sparks along the fins. Even &eQuiet&r has a signal.",
+    "",
+    "Empty the barrel to reset the line. Leave ten seconds between calls. Try it on the track belt, or let it announce the first sheet from your press.",
+    "",
+    "For a moment the light travels both ways. Is that what the old mills were listening for?"
+  ],
+  "task.310000000000004C.title": "Let your ray hear the comparator switch on",
+  "quest.2100000000000060.title": "The second channel",
+  "quest.2100000000000060.quest_subtitle": "Optional  /  The garden gets first pick",
+  "quest.2100000000000060.quest_desc": [
+    "At Twin Wheel Mill, overflow fed the lower wheel. Can your smoker wait too?",
+    "",
+    "Send ten spare Emberroots. Mix six with seeds and water. Save four for fuel.",
+    "",
+    "Once &e3 Bone Meal&r reach storage, send all four fuel roots together. Carry the meal and &e2 loaves&r."
+  ],
+  "task.3100000000000060.title": "Carry 3 bone meal and 2 loaves together",
+  "chapter.1100000000000008.title": "The casting floor",
+  "quest.210000000000004D.title": "A fire that holds",
+  "quest.210000000000004D.quest_subtitle": "Fire your first Fireproof Brick.",
+  "quest.210000000000004D.quest_desc": [
+    "The old mills left a pale crust on the inside of their furnaces. Without it, the heat that turns iron into steel would ruin the walls.",
+    "",
+    "Bring &eFireclay&r up from below or make it beside your garden. Use a whole clay block in the mixer. Loose clay balls can turn to cement before the Emberroot arrives.",
+    "",
+    "A small line can take &e151 individual bricks&r. A furnace will do. If you have a fan, see &eEight at a time&r for a way to fire a stack while you work on the iron."
+  ],
+  "quest.210000000000004E.title": "The iron before steel",
+  "quest.210000000000004E.quest_subtitle": "Make Cast Iron in a heated basin.",
+  "quest.210000000000004E.quest_desc": [
+    "Cast iron gives you the fittings to carry heat into the furnace. Fit a &eMechanical Press&r over a heated basin. Try one ingot first, then use it as the filter.",
+    "",
+    "For one small furnace, turn &e39 iron and 39 coal&r into Cast Iron. Press 18 of those ingots into sheets. Keep the other 21 whole.",
+    "",
+    "Open &ePlan&r to size the copper order for your pipes. Under &eWash order&r, try 74 iron for a sample build. See how much ore the sand you brought home can save."
+  ],
+  "quest.210000000000004F.title": "An opening in the wall",
+  "quest.210000000000004F.quest_subtitle": "Make a Blast Furnace Output.",
+  "quest.210000000000004F.quest_desc": [
+    "Leave room under the outlet before you build up. One pipe will need to go straight down.",
+    "",
+    "Try a &ethree by three&r base with reinforced corners and a solid centre. Face the output outwards in the middle of one edge. Carry the corners up two layers and leave the shaft hollow.",
+    "",
+    "Put the hot air hatch in the middle layer. Feed iron, coke dust and flux through a hatch above the hollow. Vent gas at the top. Click the &emolten steel&r bucket for the process."
+  ],
+  "quest.2100000000000050.title": "The last few inches",
+  "quest.2100000000000050.quest_subtitle": "Set aside a Casting Basin.",
+  "quest.2100000000000050.quest_desc": [
+    "A good pour can look like a stalled furnace. Look inside the &eCasting Basin&r before adding more coal.",
+    "",
+    "Run the steel outlet to the basin. A hopper underneath can feed a barrel. If the first ingot sits there, check for a redstone signal locking the hopper.",
+    "",
+    "Keep the slag line clear underneath the furnace. Click the &esteel ingot&r here to see how much metal fills one mould."
+  ],
+  "quest.2100000000000051.title": "Eight for the workshop",
+  "quest.2100000000000051.quest_subtitle": "Hold eight Steel Ingots together.",
+  "quest.2100000000000051.quest_desc": [
+    "Start the air and fluid lines before feeding the oven. Give it &efour coal&r. Send the coke through crushing wheels to the furnace along with four Crushed Raw Iron and four Limesand.",
+    "",
+    "With steady heat, the barrel should hold &eeight ingots&r. It can take nearly two minutes for the first one to drop. Take the batch into your hands. You keep all eight.",
+    "",
+    "Before the next run, look at the gas tank. Two of those ingots could give the furnace a way to keep working while you build."
+  ],
+  "quest.2100000000000052.title": "More than coke",
+  "quest.2100000000000052.quest_subtitle": "Optional  /  Make a Coke Oven.",
+  "quest.2100000000000052.quest_desc": [
+    "The black lump and the dark oil both have work to do. One feeds the furnace. The other lights the stove.",
+    "",
+    "Catch the coke at the front. Turn the &eCrushing Wheels&r towards their gap and feed the dust into the top hatch. Draw creosote from the side. No wheels yet? See &eStone in the charge&r.",
+    "",
+    "Give carbon dioxide a separate exit above. If the oven stops after one batch, check that outlet. Click the &ecoal coke&r here to see what else the oven makes."
+  ],
+  "quest.2100000000000053.title": "A clear breath",
+  "quest.2100000000000053.quest_subtitle": "Optional  /  Make an Air Intake.",
+  "quest.2100000000000053.quest_desc": [
+    "A shaft that moves your pumps can leave the intake struggling. Give the intake a clear face and read its own speed.",
+    "",
+    "Try &e64 RPM&r at the intake and 8 at the pumps. Gear up just the intake or give it a separate drive. Follow the arrows on the air pump towards the lower stove.",
+    "",
+    "Read the free capacity at a Stressometer. In &ePlan&r, enter that much SU and add just the machines you want on that shaft. What happens if you slow one branch?"
+  ],
+  "quest.2100000000000054.title": "Heat on the move",
+  "quest.2100000000000054.quest_subtitle": "Optional  /  Make a pair of Blast Stoves.",
+  "quest.2100000000000054.quest_desc": [
+    "Stack the two stove blocks. Feed &ecreosote&r from above and air through the side of the lower block.",
+    "",
+    "Take hot air from underneath to the side hatch on the furnace. Give the stove its own exhaust line. A full exhaust tank can stop a stove with plenty of fuel left.",
+    "",
+    "The first charge takes patience. Click the &ehot air&r bucket to see the process. Check the intake and the creosote pipe before making another stove."
+  ],
+  "quest.2100000000000055.title": "Stone in the charge",
+  "quest.2100000000000055.quest_subtitle": "Optional  /  Keep four Limesand for a pour.",
+  "quest.2100000000000055.quest_desc": [
+    "Save some of the pale stone from your garden. The same powder that helps line the walls also carries impurities out of the hot metal.",
+    "",
+    "Run &eLimestone&r through Crushing Wheels. If the stone is slow to arrive, look back at &eStone from the garden&r for the honey channel.",
+    "",
+    "No crushers yet? A pair takes &e21 Mechanical Crafters&r, made with seven Electron Tubes. Start with the brass branch in &eThe working mill&r. Two Water Wheels will turn them all. One stalls.",
+    "",
+    "Divert four Limesand into a separate bin before the clay mixer takes it all."
+  ],
+  "quest.2100000000000056.title": "Keep the streams apart",
+  "quest.2100000000000056.quest_subtitle": "Optional  /  Prepare a Smart Fluid Pipe.",
+  "quest.2100000000000056.quest_desc": [
+    "The first run needs a filter before you have any metal to put in it. A picture from JEI will do.",
+    "",
+    "Open a &eList Filter&r in your hand. Search for Molten Steel and drag the bucket picture from JEI into a slot. Apply the filter to the front pipe.",
+    "",
+    "Use another for &eMolten Slag&r on the pipe below. Keep the outlets independent all the way to their destinations."
+  ],
+  "quest.2100000000000057.title": "Room for the next pour",
+  "quest.2100000000000057.quest_subtitle": "Optional  /  Make a Flarestack.",
+  "quest.2100000000000057.quest_desc": [
+    "The next order can choke on its own gas. Two of your first eight steel ingots will buy the metal for a &eFlarestack&r.",
+    "",
+    "Try returning some gas to the top of the stove. Feed excess to a &eFlarestack&r on a separate branch. Keep the oven and stove exhaust on their own lines.",
+    "",
+    "Wait until gas is reaching the stove before you divert the creosote. Then the next batch of coal can supply your railway as well."
+  ],
+  "quest.2100000000000058.title": "Hold something back",
+  "quest.2100000000000058.quest_subtitle": "Optional  /  Read a tank with a Threshold Switch.",
+  "quest.2100000000000058.quest_desc": [
+    "A pump that empties every last drop can leave your stove without fuel. Let the tank decide when to spare some.",
+    "",
+    "Try a low mark at &e25%&r and a high mark at &e75%&r. Invert the switch so a low tank powers the clutch and stops the overflow pump.",
+    "",
+    "Watch a refill. The branch should wake near the high mark, then run until it reaches the low one. Your main fuel pump can keep turning."
+  ],
+  "task.3100000000000059.title": "Hear your ray answer the steel barrel",
+  "quest.2100000000000059.title": "A note in the iron",
+  "quest.2100000000000059.quest_subtitle": "Optional  /  Hear your ray answer a steel delivery.",
+  "quest.2100000000000059.quest_desc": [
+    "With the pumps turning and the stove breathing, the first ingot barely makes a sound. Your ray can still pick it out.",
+    "",
+    "Start with an empty barrel. Set a &ecomparator&r between it and the Listening Station, facing the cushion. Let your ray settle close by with the tune you taught it.",
+    "",
+    "Stay near as steel reaches the barrel. If the comparator is already lit, empty the barrel and give your ray a quiet moment before the next delivery."
+  ],
+  "quest.210000000000005A.title": "Eight at a time",
+  "quest.210000000000005A.quest_subtitle": "Optional  /  Hold eight Fireproof Bricks.",
+  "quest.210000000000005A.quest_desc": [
+    "Blow air through contained lava and iron bars over a &eDepot&r. Try four Fireclay Balls. Use one brick to filter the Smart Chute below.",
+    "",
+    "Point a Brass Funnel from an empty barrel onto the depot. If it pulls, &eturn it with a wrench&r. Use a Fireclay Ball on its filter.",
+    "",
+    "Hold right-click on the filter. Release on &eExactly 8&r, then fill the barrel. If the last four wait, change the amount to four or add another mix."
+  ],
+  "quest.210000000000005B.title": "Four for the furnace",
+  "quest.210000000000005B.quest_subtitle": "Optional  /  Hold four Crushed Raw Iron.",
+  "quest.210000000000005B.quest_desc": [
+    "You need &efour Crushed Raw Iron&r for the furnace. If the wash takes every piece, the steel line will wait forever.",
+    "",
+    "Put a &eParts Bin&r above the hopper feeding your wash. Hold shears in your offhand and four crushed iron in your main hand. Right-click the bin to set the mark.",
+    "",
+    "Put the shears away and deposit the four. Only the excess goes down. Take your four by hand when the furnace is ready. The next delivery fills the gap first."
+  ],
+  "quest.210000000000005C.title": "Sleepers from the oven",
+  "quest.210000000000005C.quest_subtitle": "Optional  /  Hold four Hardened Planks.",
+  "quest.210000000000005C.quest_desc": [
+    "Once furnace gas can keep your stove hot, the oven has creosote to spare. One bucket treats &efour planks&r.",
+    "",
+    "Run a few boards under a &eSpout&r. Collect four before you connect the rest of the line. If the stove goes cold, send the oil back until the gas catches up.",
+    "",
+    "Feed the treated wood into your usual track line in place of slabs. Two deployers add a nugget each, then a press finishes the rail. Stone still works."
+  ],
+  "quest.210000000000005D.title": "A floor from the furnace",
+  "quest.210000000000005D.quest_subtitle": "Optional  /  Hold eight Slag Blocks.",
+  "quest.210000000000005D.quest_desc": [
+    "Your first eight ingots leave enough molten slag for &eeight blocks&r. The next stretch of workshop floor is already in the tank.",
+    "",
+    "Run the slag pipe into a second &eCasting Basin&r. Leave the first one free for steel. Try a hopper under the new basin to pull out the cooled blocks.",
+    "",
+    "A full barrel can stop the furnace just as surely as an empty coal bin. If both outlets go quiet, check the slag side first."
+  ],
+  "task.310000000000005E.title": "Let the barrel fill to eight steel",
+  "quest.210000000000005E.title": "The eighth note",
+  "quest.210000000000005E.quest_subtitle": "Optional  /  Let your ray count a delivery.",
+  "quest.210000000000005E.quest_desc": [
+    "You heard the first ingot arrive. Can your ray tell you when the order is ready?",
+    "",
+    "Start with an empty barrel. Let the first steel arrive on its own and leave it there. Stay within &e24 blocks&r of the cushion while the rest collect.",
+    "",
+    "Look at the cushion with an empty hand to see the count. At &eeight&r, watch the tips of its fins. Now you can ask your ray to count other things."
+  ],
+  "task.310000000000005F.title": "Finish a paper order for any item",
+  "quest.210000000000005F.title": "A paper order",
+  "quest.210000000000005F.quest_subtitle": "Optional  /  Set a count and let the barrel fill.",
+  "quest.210000000000005F.quest_desc": [
+    "One steel ingot and a shaft make four Steel Cogwheels. They mesh with ordinary cogs at the same speed. Let your ray tell you when all four arrive.",
+    "",
+    "Hold &efour sheets of paper&r and right-click your resting ray. Send the gears into the empty barrel. Your ray counts matches to the first item. Keep the paper.",
+    "",
+    "Stay nearby until the fins light up. Any product works. Change the stack of paper to set a new target. Show the same amount again to cancel."
+  ],
+  "quest.2100000000000061.title": "The mold comes back",
+  "quest.2100000000000061.quest_subtitle": "Optional  /  Make a reusable pump mold",
+  "quest.2100000000000061.quest_desc": [
+    "Spend one steel pipe on a &emold&r. Each new batch saves six press strokes.",
+    "",
+    "Pour steel into the mold. Mill it to free &efour housings&r. Fit each with a cogwheel.",
+    "",
+    "Let an arm return the empty mold. Pause it while housings wait in the hopper."
+  ],
+  "quest.2100000000000062.title": "A spare for the bench",
+  "quest.2100000000000062.quest_subtitle": "Optional  /  Hold four Capacitors together",
+  "quest.2100000000000062.quest_desc": [
+    "One Generator assembly takes three &eCapacitors&r. A batch leaves you a spare.",
+    "",
+    "Leave steel under the Press for &ethree strokes&r. Move the Heavy Plate to a Deployer.",
+    "",
+    "Load the hand with one layer at a time. Collect all four before you split the batch."
+  ],
+  "quest.2100000000000063.title": "A light on the quay",
+  "quest.2100000000000063.quest_subtitle": "Optional  /  Bring back a bucket of Crude Oil",
+  "quest.2100000000000063.quest_desc": [
+    "Leave a light at home. Look for &eCrude Oil&r in a far desert. An early bucket still counts.",
+    "",
+    "Use the bucket on an &eItem Drain&r. Pouring against a tank spills the oil.",
+    "",
+    "Pump it to a &eGas Lamp&r. The lamp keeps burning after the pipe runs clear."
+  ],
+  "quest.2100000000000064.title": "The same globe, twice",
+  "quest.2100000000000064.quest_subtitle": "Sunrise  /  Charge a Glass Globe",
+  "quest.2100000000000064.quest_desc": [
+    "The old mills sent six charged globes to sea. Nobody wrote down an empty one coming back.",
+    "",
+    "Set a &eGlass Globe&r on a Depot and give a Deployer a &eRadiant Wick&r. The light moves into the glass. You keep the Starwick. No Deployer yet? See &eA hand at the bench&r in The working mill.",
+    "",
+    "Hang a &eGarden Lens&r up to four blocks above a bed. Load the globe by hand or from a hopper. The youngest plant goes first, and a ripe bed costs nothing.",
+    "",
+    "Put a hopper under the lens. Charge the empty globe and send it round again."
+  ],
+  "quest.2100000000000065.title": "The last return",
+  "quest.2100000000000065.quest_subtitle": "Sunrise  /  Send one light out with your ray",
+  "quest.2100000000000065.quest_desc": [
+    "The mills wrote down every light that left. The column for what came home is empty.",
+    "",
+    "Rest your ray beside a &eTide Lantern&r with open sky to the east. Show it a &eCharged Globe&r. The light goes with it and the glass stays with you.",
+    "",
+    "Stay close and look east. You can sneak and use to call it home early, but that light is spent.",
+    "",
+    "Wait for two knocks. From then on, the sun comes up for you every day."
+  ],
+  "task.3100000000000065.title": "Two knocks from home"
+}
