@@ -1,30 +1,31 @@
 # The Last Sunrise
 
-A Minecraft modpack for NeoForge 21.1.265 on Minecraft 1.21.1. Tend a Vesper Ray, build a workshop and bring light back to a sunless world.
+**[Download The Last Sunrise 1.4 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.4/The-Last-Sunrise-1.4.zip)** · [Release notes](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.4)
 
-This repository is the pack's download list. A small updater reads `pack.toml` each time the game starts and fetches only what changed, so nobody has to swap files by hand.
+Keep the ZIP intact. Import it as a **new profile** in your launcher, then press Play and join at the usual server address. This playtest starts everyone in a fresh world.
 
-## Install with Prism Launcher
+| Launcher | How to import the ZIP |
+| --- | --- |
+| Prism Launcher | **Add Instance → Import**. Browse to the ZIP and select **OK**. |
+| CurseForge | **Minecraft → My Modpacks → Import → Choose .zip file**. Review the custom files and choose **All Files**. |
+| ATLauncher | Select your Minecraft account, then **Instances → Import → Browse**. Select the ZIP and click **Import**. |
 
-1. Create an instance with Minecraft 1.21.1 and NeoForge 21.1.265, and give it 6 GB of memory.
-2. Download `packwiz-installer-bootstrap.jar` from the [packwiz project](https://github.com/packwiz/packwiz-installer-bootstrap/releases) and put it in the instance's `minecraft` folder.
-3. In the instance's Settings, under Custom commands, set the pre-launch command to:
+**CurseForge can show Play even when the pack is incomplete.** Choosing “CurseForge Files Only” skips the quests and our three custom mods. If you picked that option, import the ZIP again as a new profile and choose **All Files**.
 
-   ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/DigitalS3A/the-last-sunrise-pack/main/pack.toml
-   ```
+The launcher downloads 38 dependencies. Our ZIP includes three custom mods that may appear in a trust prompt.
 
-4. Press Launch. The first start downloads about 145 MB. Later starts download only what changed.
+- `lastsunrise-dev.jar`
+- `sunrise-molds.jar`
+- `sunrise-pressure.jar`
 
-Your own key bindings and settings in `options.txt` are kept across updates.
+Use the download link above. GitHub’s green **Code → Download ZIP** button and the **Source code** archives contain repository files. The older 1.2 updater stays on 1.2.
 
-## What is in here
+## Your first evening
 
-- `pack.toml` and `index.toml`: the list of files and their checksums.
-- `mods/*.pw.toml`: one small file per mod, pointing at that mod's own download on Modrinth or the FTB Maven. No third-party mod file is stored here.
-- `mods/sunrise-molds.jar`, `mods/sunrise-pressure.jar` and, on the releases page, `lastsunrise-dev.jar`: the pack's own mods.
-- `config/`: the pack's settings and its quest book.
+Press **J** for the quest book. Look for Silverreed by the water if you need wool for the Listening Station. Once you find a place to settle, use `/sethome` and `/home`. Remember to look up.
+
+Minecraft 1.21.1 · NeoForge 21.1.265 · Recommended memory 6 GB
 
 ## Licence
 
-The Last Sunrise mods, art, sounds, quests and text are the pack authors' own work. All rights reserved. Every other mod belongs to its authors and is downloaded from where they publish it, under their licence.
+The Last Sunrise mods, art, sounds, quests and text are the pack authors' own work. All rights reserved. Other mods belong to their authors and are downloaded from their published sources under their respective licences.
