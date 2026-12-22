@@ -1,11 +1,11 @@
-# The Last Sunrise · 1.6.0 Beta
+# The Last Sunrise · 1.7.0 Beta
 
 **Beta release** · The pack is in active development. Expect balance changes and occasional bugs. We’ll give advance notice if an update needs a new world.
 
 
-**[Download The Last Sunrise 1.6.0 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.6/The-Last-Sunrise-1.6.zip)** · [Release notes](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.6)
+**[Download The Last Sunrise 1.7.0 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.7/The-Last-Sunrise-1.7.zip)** · [Release notes](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.7)
 
-**Already playing 1.5 with AutoModpack?** Keep the same instance. Join the server, choose **Update** if prompted, then **Close game** and press Play again. Rejoin at the usual address. Your existing map stays in that instance.
+**Already playing 1.5 or 1.6 with AutoModpack?** Keep the same instance. Join the server, choose **Update** if prompted, then **Close game** and press Play again. Rejoin at the usual address. Your existing map stays in that instance.
 
 **New here?** Download the ZIP above and import it directly. Leave it zipped. If you use the manual edition, use the manual link below and keep the old profile until you’ve checked your map.
 
@@ -21,17 +21,17 @@
 
 1. Join at the usual address. Choose **Sync modpack**.
 2. Paste the **full signing fingerprint** from the host’s private message and choose **Verify**. Stop and check with the host if it’s missing, changes unexpectedly or fails verification.
-3. Review the offer. Version 1.6 manages 28 files, including 25 quest files. The warning about three unpublished mods is expected for `lastsunrise-dev.jar`, `sunrise-molds.jar` and `sunrise-pressure.jar`. If other unpublished mods appear, check with the host.
+3. Review the offer. Version 1.7 manages 28 files, including 25 quest files. The warning about three unpublished mods is expected for `lastsunrise-dev.jar`, `sunrise-molds.jar` and `sunrise-pressure.jar`. If other unpublished mods appear, check with the host.
 4. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** only if you want to trust future updates from this host. Select **Download** once the countdown ends.
 5. If you see **Restart the game**, choose **Close game**, press Play on the same profile and rejoin. If the connection times out during review, reconnect.
 
 AutoModpack can update our custom mods and questbook. A launcher, loader or third-party mod change may still need a fresh import. Keep your profile in place between updates.
 
-**Having trouble syncing?** [Download the manual 1.6 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.6/The-Last-Sunrise-1.6-Manual.zip) and import it separately with the same steps. It includes the same playable content without AutoModpack. Join directly and use a new manual ZIP when the pack changes.
+**Having trouble syncing?** [Download the manual 1.7 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.7/The-Last-Sunrise-1.7-Manual.zip) and import it separately with the same steps. It includes the same playable content without AutoModpack. Join directly and use a new manual ZIP when the pack changes.
 
-## Missing your old map?
+## Keeping your map
 
-Keep both profiles. If exploration from your **1.4** profile is missing, close Minecraft and follow the instructions in [Map Recovery from 1.4 to 1.5 or 1.6](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.6/TLS-Map-Recovery-1.4-to-1.6.zip). It backs up the destination and keeps newer tiles when the maps overlap. It only accepts a 1.4 source profile. Skip this tool if your map looks right.
+Keep playing in the same synced instance. If you import a new profile, keep your old one too. The earlier recovery utility has not been verified for a 1.7 destination.
 
 ## Where to start
 
