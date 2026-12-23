@@ -1,22 +1,24 @@
-# The Last Sunrise · 1.8.0 Beta
+# The Last Sunrise · 1.8.1 Beta
 
 **Beta release with a new world.** Everyone starts fresh. Bases, items, quest pages and maps from 1.7 stay behind. The pack is still changing, so expect bugs, balance changes and more new worlds.
 
-## Already on 1.7? Press Play
+**1.8.1 fixes a crash** that could stop the game when a shaft into the star caves was open to the sky. If you play in a single-player world made from the 1.8 ZIP, get the new one.
+
+## Already on 1.7 or 1.8? Press Play
 
 If your pack updates itself (it asked you to sync when you first joined), you don't download anything.
 
 1. Close Minecraft completely.
-2. Press Play on the same profile you use now. It fetches 1.8 by itself.
+2. Press Play on the same profile you use now. It fetches the update by itself.
 3. Join at the usual address.
 
 Your old map stays in the profile and doesn't mix with the new world.
 
-**Optional, for ship builders.** Your profile keeps its older version of Sable, the ship mod. To get the new one, close the game, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
+**Do this once if you came from 1.7.** Your profile keeps its older version of Sable, the ship mod. You can still join, but the new one matches the server. After the update has loaded once, close the game, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.8
+## New here, or on the Manual ZIP? Import 1.8.1
 
-**[Download The Last Sunrise 1.8.0 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8/The-Last-Sunrise-1.8.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.8.1 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8.1/The-Last-Sunrise-1.8.1.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -33,7 +35,7 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.8 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8/The-Last-Sunrise-1.8-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.8.1 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8.1/The-Last-Sunrise-1.8.1-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
