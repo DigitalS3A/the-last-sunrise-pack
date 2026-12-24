@@ -1,8 +1,17 @@
-# The Last Sunrise · 1.9.3 Beta
+# The Last Sunrise · 1.9.4 Beta
 
 **Your world stays.** Bases, items, rays and quest ticks carry over from 1.8 and 1.9. Coming from 1.7, everyone starts fresh.
 
-**Everybody updates at the same time.** The server runs 1.9.3, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Everybody updates at the same time.** The server runs 1.9.4, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+
+## New in 1.9.4
+
+- **Bring a camera.** Take photos, develop the film in starlight and hang the prints on your wall, up to three blocks wide.
+- **Your ray reads photos.** Show it one and it sets off toward the place where the photo was taken. Old photographs in Wayfarer's Chests lead to places from when the sun still rose.
+- **Nets that fish by themselves,** and a roost for your hen.
+- **Electric trains,** with steps that fold out at the platform and bellows you can walk through.
+
+[The notes for 1.9.4](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.4)
 
 ## New in 1.9.3
 
@@ -33,9 +42,9 @@ If the game asks **Review update**, press Update and then Play once more.
 
 **Do this once if you came from 1.7.** Your profile keeps its older version of Sable, the ship mod. You can still join, but the new one matches the server. After the update has loaded once, close the game, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.9.3
+## New here, or on the Manual ZIP? Import 1.9.4
 
-**[Download The Last Sunrise 1.9.3 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.3/The-Last-Sunrise-1.9.3.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.4 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.4/The-Last-Sunrise-1.9.4.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -43,7 +52,7 @@ If the game asks **Review update**, press Update and then Play once more.
 | CurseForge | **Minecraft → My Modpacks → Import → Choose .zip file**. Select **All Files** when prompted. |
 | ATLauncher | Select your Minecraft account, then **Instances → Import → Browse**. Select the ZIP and click **Import**. |
 
-**CurseForge can show Play after skipping required files.** If you chose “CurseForge Files Only”, import again as a new profile with **All Files**. The launcher downloads 58 mods. The ZIP also contains AutoModpack and our three custom mods.
+**CurseForge can show Play after skipping required files.** If you chose “CurseForge Files Only”, import again as a new profile with **All Files**. The launcher downloads 61 mods. The ZIP also contains AutoModpack and our three custom mods.
 
 First connection:
 
@@ -52,7 +61,7 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.9.3 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.3/The-Last-Sunrise-1.9.3-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.4 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.4/The-Last-Sunrise-1.9.4-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
