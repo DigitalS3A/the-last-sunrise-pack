@@ -1,21 +1,21 @@
-# The Last Sunrise · 1.9.0 Beta
+# The Last Sunrise · 1.9.2 Beta
 
-**Your 1.8 world stays.** Bases, items, rays and quest ticks carry over. Coming from 1.7, everyone starts fresh.
+**Your world stays.** Bases, items, rays and quest ticks carry over from 1.8 and 1.9. Coming from 1.7, everyone starts fresh.
 
-**Everybody updates at the same time.** The server runs 1.9.0, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Everybody updates at the same time.** The server runs 1.9.2, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
 
-## New in 1.9
+## New in 1.9.2
 
-- **Steel opens the star caves.** Hang a Star Lift over your own floor, turn its shaft and it digs all the way down.
-- **The sea in the sky is a place now.** There are two ways up, and good reasons to go.
-- **Rays grow up.** A ray raised in the light of your own sun can light a dark glasshouse bed by itself.
-- **Somebody answers.** Build a Burning Glass, send your ray's song into the sky and see who heard it.
-- **The quest book says why,** and big builds tell you which place comes next.
-- **You can see which chests you've looted,** and lone houses are about seven times rarer in land nobody has visited yet.
+- **Your sun needs the Nether and the Celestial Sea.** A vent, a mold from a buried foundry and water that lifts things. You don't have to fight for any of it.
+- **The Nether is ours now.** Go in and follow the glowing seams.
+- **Better Combat is part of the pack,** and you can cast your own weapons once steel runs.
+- **Building plans you can stand in.** Four big builds appear see-through in your world, layer by layer.
+- **By ship to the Celestial Sea.** The first trip up is by ship, and riding along on a friend's ship counts.
+- **Iron falls from the sky** about every 40 minutes of play.
 
-[Everything that's new and fixed](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.0)
+[Everything that's new and fixed](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.2)
 
-## Already on 1.7 or 1.8? Press Play
+## Already playing? Press Play
 
 If your pack updates itself (it asked you to sync when you first joined), you don't download anything.
 
@@ -27,9 +27,9 @@ If the game asks **Review update**, press Update and then Play once more.
 
 **Do this once if you came from 1.7.** Your profile keeps its older version of Sable, the ship mod. You can still join, but the new one matches the server. After the update has loaded once, close the game, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.9.0
+## New here, or on the Manual ZIP? Import 1.9.2
 
-**[Download The Last Sunrise 1.9.0 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.0/The-Last-Sunrise-1.9.0.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.2 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.2/The-Last-Sunrise-1.9.2.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -37,7 +37,7 @@ If the game asks **Review update**, press Update and then Play once more.
 | CurseForge | **Minecraft → My Modpacks → Import → Choose .zip file**. Select **All Files** when prompted. |
 | ATLauncher | Select your Minecraft account, then **Instances → Import → Browse**. Select the ZIP and click **Import**. |
 
-**CurseForge can show Play after skipping required files.** If you chose “CurseForge Files Only”, import again as a new profile with **All Files**. The launcher downloads 55 mods. The ZIP also contains AutoModpack and our three custom mods.
+**CurseForge can show Play after skipping required files.** If you chose “CurseForge Files Only”, import again as a new profile with **All Files**. The launcher downloads 58 mods. The ZIP also contains AutoModpack and our three custom mods.
 
 First connection:
 
@@ -46,7 +46,7 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.9.0 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.0/The-Last-Sunrise-1.9.0-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.2 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.2/The-Last-Sunrise-1.9.2-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
