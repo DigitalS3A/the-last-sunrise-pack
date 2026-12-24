@@ -1,8 +1,19 @@
-# The Last Sunrise · 1.8.1 Beta
+# The Last Sunrise · 1.9.0 Beta
 
-**Beta release with a new world.** Everyone starts fresh. Bases, items, quest pages and maps from 1.7 stay behind. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Your 1.8 world stays.** Bases, items, rays and quest ticks carry over. Coming from 1.7, everyone starts fresh.
 
-**1.8.1 fixes a crash** that could stop the game when a shaft into the star caves was open to the sky. If you play in a single-player world made from the 1.8 ZIP, get the new one.
+**Everybody updates at the same time.** The server runs 1.9.0, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+
+## New in 1.9
+
+- **Steel opens the star caves.** Hang a Star Lift over your own floor, turn its shaft and it digs all the way down.
+- **The sea in the sky is a place now.** There are two ways up, and good reasons to go.
+- **Rays grow up.** A ray raised in the light of your own sun can light a dark glasshouse bed by itself.
+- **Somebody answers.** Build a Burning Glass, send your ray's song into the sky and see who heard it.
+- **The quest book says why,** and big builds tell you which place comes next.
+- **You can see which chests you've looted,** and lone houses are about seven times rarer in land nobody has visited yet.
+
+[Everything that's new and fixed](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.0)
 
 ## Already on 1.7 or 1.8? Press Play
 
@@ -12,13 +23,13 @@ If your pack updates itself (it asked you to sync when you first joined), you do
 2. Press Play on the same profile you use now. It fetches the update by itself.
 3. Join at the usual address.
 
-Your old map stays in the profile and doesn't mix with the new world.
+If the game asks **Review update**, press Update and then Play once more.
 
 **Do this once if you came from 1.7.** Your profile keeps its older version of Sable, the ship mod. You can still join, but the new one matches the server. After the update has loaded once, close the game, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.8.1
+## New here, or on the Manual ZIP? Import 1.9.0
 
-**[Download The Last Sunrise 1.8.1 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8.1/The-Last-Sunrise-1.8.1.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.0 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.0/The-Last-Sunrise-1.9.0.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -35,11 +46,11 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.8.1 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.8.1/The-Last-Sunrise-1.8.1-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.0 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.0/The-Last-Sunrise-1.9.0-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
-- **Land before you build on a ship.** A player of another pack reported a crash when placing blocks on a moving ship. Take big ships apart before you log off. 1.8 has a newer version of the ship mod, and nobody has tested it in full flight yet.
+- **Land before you build on a ship.** A player of another pack reported a crash when placing blocks on a moving ship. Take big ships apart before you log off. Our own test ship has flown with the current ship mod, but nobody has tried a long trip with friends on board yet.
 - The story ends at the artificial sun for now. The lasting sunrise comes in a later update.
 - Found something broken? Say what you were doing and where, with a screenshot if you can.
 
