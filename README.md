@@ -1,8 +1,17 @@
-# The Last Sunrise · 1.9.8 Beta
+# The Last Sunrise · 1.9.9 Beta
 
 **Your world stays.** Bases, items, rays and quest ticks carry over from 1.8 and 1.9. Coming from 1.7, everyone starts fresh.
 
-**Everybody updates at the same time.** The server runs 1.9.8, and an older version can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Everybody updates at the same time.** The server runs 1.9.9. Anything older than 1.9.8 can't join, and 1.9.8 itself misses what's new. The pack is still changing, so expect bugs, balance changes and more new worlds.
+
+## New in 1.9.9
+
+- **Three small animals ride on you at once:** otter, dormouse and Copper Snail.
+- **Your guard dog bites** monsters near its mat, and never dies as long as it has one.
+- **Every achievement is announced to everybody.**
+- **Calmer iron showers,** and trains no longer get stuck in portals.
+
+[The notes for 1.9.9](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.9)
 
 ## New in 1.9.8
 
@@ -79,9 +88,9 @@ If the game asks **Review update**, press Update and then Play once more.
 
 **Did your game stop with "Mod sodium is incompatible with veil"?** That's an old copy of Sable, the ship mod, left from 1.7. Press Play: the updater replaces it and asks you to close the game. Press Play once more and you're in. If the message stays, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.9.8
+## New here, or on the Manual ZIP? Import 1.9.9
 
-**[Download The Last Sunrise 1.9.8 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.8/The-Last-Sunrise-1.9.8.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.9 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.9/The-Last-Sunrise-1.9.9.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -98,7 +107,7 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.9.8 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.8/The-Last-Sunrise-1.9.8-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.9 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.9/The-Last-Sunrise-1.9.9-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
