@@ -1,8 +1,18 @@
-# The Last Sunrise · 1.9.11 Beta
+# The Last Sunrise · 1.9.12 Beta
 
 **Your world stays.** Bases, items, rays and quest ticks carry over from 1.8 and 1.9. Coming from 1.7, everyone starts fresh.
 
-**Everybody updates at the same time.** The server runs 1.9.11. Anything older can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Everybody updates at the same time.** The server runs 1.9.12. Anything older can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+
+## New in 1.9.12
+
+- **The story goes on:** Chapter 6, "Who answered?", with 13 pages.
+- **An Observatory** draws your ray's song and every answer, so you can compare them with the sound off too.
+- **A Ring Gate** to another place in the same world. The first trip goes by train, and riding in a friend's train counts.
+- **Ring Silver** from drifting rings, where you weigh a third and a fall costs nothing.
+- **Twin Crates:** what you put into one comes out of the other, even in the Nether.
+
+[The notes for 1.9.12](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.12)
 
 ## New in 1.9.11
 
@@ -108,9 +118,9 @@ If the game asks **Review update**, press Update and then Play once more.
 
 **Did your game stop with "Mod sodium is incompatible with veil"?** That's an old copy of Sable, the ship mod, left from 1.7. Press Play: the updater replaces it and asks you to close the game. Press Play once more and you're in. If the message stays, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.9.11
+## New here, or on the Manual ZIP? Import 1.9.12
 
-**[Download The Last Sunrise 1.9.11 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.11/The-Last-Sunrise-1.9.11.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.12 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.12/The-Last-Sunrise-1.9.12.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -127,12 +137,12 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.9.11 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.11/The-Last-Sunrise-1.9.11-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.12 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.12/The-Last-Sunrise-1.9.12-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
 - **Land before you build on a ship.** A player of another pack reported a crash when placing blocks on a moving ship. Take big ships apart before you log off. Our own test ship has flown with the current ship mod, but nobody has tried a long trip with friends on board yet.
-- The story ends at the artificial sun for now. The lasting sunrise comes in a later update.
+- The story pauses at the end of Chapter 6 for now. The lasting sunrise comes in a later update.
 - Found something broken? Say what you were doing and where, with a screenshot if you can.
 
 ## Where to start
