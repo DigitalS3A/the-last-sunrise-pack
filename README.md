@@ -1,8 +1,18 @@
-# The Last Sunrise · 1.9.23 Beta
+# The Last Sunrise · 1.9.24 Beta
 
 **Your world stays.** Bases, items, rays and quest ticks carry over from 1.8 and 1.9. Coming from 1.7, everyone starts fresh.
 
-**Everybody updates at the same time.** The server runs 1.9.23. Anything older can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+**Everybody updates at the same time.** The server runs 1.9.24. Anything older can't join. The pack is still changing, so expect bugs, balance changes and more new worlds.
+
+## New in 1.9.24
+
+Your world stays, and everything new is optional.
+
+- **Your ray remembers what you show it.** Bring home a Landing Bell or a Storm Glass from an old place, show it to your ray, and it calls you when the thing goes off.
+- **Wayfarer's Chests hold parts for the chapter you're in,** up to the end of chapter 3.
+- **Light the old signal huts again** with a Radiant Wick. They stay lit for everybody, and there's a drawer behind the chest.
+
+[The notes for 1.9.24](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/tag/v1.9.24)
 
 ## New in 1.9.23
 
@@ -224,9 +234,9 @@ If the game asks **Review update**, press Update and then Play once more.
 
 **Did your game stop with "Mod sodium is incompatible with veil"?** That's an old copy of Sable, the ship mod, left from 1.7. Press Play: the updater replaces it and asks you to close the game. Press Play once more and you're in. If the message stays, open the profile's `mods` folder, delete `sable-neoforge-1.21.1-2.0.6.jar` and press Play. The new version is already in the update.
 
-## New here, or on the Manual ZIP? Import 1.9.23
+## New here, or on the Manual ZIP? Import 1.9.24
 
-**[Download The Last Sunrise 1.9.23 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.23/The-Last-Sunrise-1.9.23.zip)** and leave it zipped. Import it as a new profile.
+**[Download The Last Sunrise 1.9.24 Beta ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.24/The-Last-Sunrise-1.9.24.zip)** and leave it zipped. Import it as a new profile.
 
 | Launcher | Import the ZIP |
 | --- | --- |
@@ -243,7 +253,7 @@ First connection:
 3. Keep the profile’s existing mods if asked. Choose **Trust this modpack from now on** if you want later updates to arrive when you press Play. Select **Download** once the countdown ends.
 4. Choose **Close game**, press Play on the same profile and rejoin.
 
-**Having trouble syncing?** [Download the manual 1.9.23 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.23/The-Last-Sunrise-1.9.23-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
+**Having trouble syncing?** [Download the manual 1.9.24 ZIP](https://github.com/DigitalS3A/the-last-sunrise-pack/releases/download/v1.9.24/The-Last-Sunrise-1.9.24-Manual.zip) and import it the same way. It has the same content without AutoModpack, so you need a new manual ZIP whenever the pack changes.
 
 ## Know before you play
 
